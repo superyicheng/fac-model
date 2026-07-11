@@ -1,0 +1,9 @@
+# Install on the RunPod GPU host (CUDA 12.x). Unsloth pulls compatible torch/bitsandbytes/peft/trl.
+unsloth
+trl>=0.12
+datasets>=3.0
+transformers>=4.46
+accelerate
+bitsandbytes
+# for serving the merged model as a local OpenAI-compatible generator:
+vllm

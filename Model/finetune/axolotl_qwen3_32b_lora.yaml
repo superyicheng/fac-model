@@ -1,0 +1,70 @@
+# Model A — Qwen3-32B, 16-bit LoRA, 2× H100 (NVLINK) FSDP. Axolotl.
+# Trains the bidirectional 文言文 translator (ZH↔文言 + EN→文言), register-tagged,
+# on the scorer-gated Alpaca data from prepare_data.py.
+#
+# Launch (2 GPUs):
+#   accelerate launch --num_processes 2 -m axolotl.cli.train axolotl_qwen3_32b_lora.yaml
+# Merge:
+#   python3 -m axolotl.cli.merge_lora axolotl_qwen3_32b_lora.yaml --lora_model_dir=./out_qwen3_32b_lora
+#
+# NOTE: base is the instruct release; swap to Qwen/Qwen3-32B-Base for pure-SFT.
+# Axolotl FSDP keys drifted across versions — if your version wants fsdp_version:2,
+# adjust the fsdp_config block (or switch to `deepspeed: deepspeed_configs/zero3_bf16.json`).
+
+base_model: Qwen/Qwen3-32B
+trust_remote_code: false
+
+load_in_8bit: false
+load_in_4bit: false          # 16-bit LoRA (higher fidelity than QLoRA)
+strict: false
+
+# Data (Alpaca instruction/input/output from prepare_data.py). Val carved from train.
+datasets:
+  - path: data/train.jsonl
+    type: alpaca
+val_set_size: 0.02
+dataset_prepared_path: last_run_prepared
+output_dir: ./out_qwen3_32b_lora
+
+adapter: lora
+lora_r: 64
+lora_alpha: 128
+lora_dropout: 0.05
+lora_target_linear: true      # all q,k,v,o,gate,up,down projections
+
+sequence_len: 2048
+sample_packing: true
+pad_to_sequence_len: true
+
+gradient_accumulation_steps: 4
+micro_batch_size: 2
+num_epochs: 3
+optimizer: adamw_torch
+lr_scheduler: cosine
+learning_rate: 0.0001         # 16-bit LoRA: lower than QLoRA's 2e-4
+warmup_ratio: 0.03
+weight_decay: 0.0
+max_grad_norm: 1.0
+
+bf16: true
+tf32: true
+flash_attention: true
+gradient_checkpointing: true
+
+logging_steps: 10
+saves_per_epoch: 1
+save_total_limit: 3
+
+fsdp:
+  - full_shard
+  - auto_wrap
+fsdp_config:
+  fsdp_limit_all_gathers: true
+  fsdp_sync_module_states: true
+  fsdp_offload_params: false
+  fsdp_use_orig_params: false
+  fsdp_cpu_ram_efficient_loading: true
+  fsdp_auto_wrap_policy: TRANSFORMER_BASED_WRAP
+  fsdp_transformer_layer_cls_to_wrap: Qwen3DecoderLayer
+  fsdp_state_dict_type: FULL_STATE_DICT
+  fsdp_sharding_strategy: FULL_SHARD
