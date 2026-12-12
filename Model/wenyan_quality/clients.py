@@ -34,7 +34,9 @@ def _embedder():
     global _EMBED
     if _EMBED is None:
         from sentence_transformers import SentenceTransformer  # heavy; lazy
-        _EMBED = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
+        # device="cpu" avoids the "Cannot copy out of meta tensor" load error on newer torch
+        # (accelerate's low-mem meta-device init doesn't materialize weights otherwise).
+        _EMBED = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2", device="cpu")
     return _EMBED
 
 
@@ -76,8 +78,8 @@ _NAT_PROMPT = (
 )
 
 _BACKTRANSLATE = (
-    "Translate this Classical Chinese (文言文) into plain modern Chinese. Output "
-    "only the translation, preserving any English/technical terms verbatim.\n\n{wy}"
+    "Translate this Classical Chinese (文言文) into plain {lang}. Output only the translation, "
+    "preserving any English/technical terms verbatim.\n\n{wy}"
 )
 
 
@@ -119,10 +121,10 @@ class AnthropicClient:
         )
         return _strip_label(self._text(resp))
 
-    def backtranslate(self, wenyan):
+    def backtranslate(self, wenyan, lang="modern Chinese"):
         resp = self.c.messages.create(
             model=self.gen_model, max_tokens=self.max_tokens,
-            messages=[{"role": "user", "content": _BACKTRANSLATE.format(wy=wenyan)}],
+            messages=[{"role": "user", "content": _BACKTRANSLATE.format(wy=wenyan, lang=lang)}],
         )
         return self._text(resp)
 
@@ -187,8 +189,8 @@ class OpenAICompatClient:
                                src_lang=("English" if source.isascii() else "modern Chinese"))
         return _strip_label(self._chat(prompt))
 
-    def backtranslate(self, wenyan):
-        return self._chat(_BACKTRANSLATE.format(wy=wenyan))
+    def backtranslate(self, wenyan, lang="modern Chinese"):
+        return self._chat(_BACKTRANSLATE.format(wy=wenyan, lang=lang))
 
     def sem_sim(self, a, b):
         return embed_sim(a, b)

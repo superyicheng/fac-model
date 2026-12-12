@@ -1,0 +1,298 @@
+[
+ {
+  "source": "## 家长会通知\n\n各位家长：\n\n学校定于2026年9月18日（星期五）下午三点半，在三年级二班教室召开本学期第一次家长",
+  "A": {
+   "score": 54.06,
+   "bigram_attest": 0.6136,
+   "fw_rate": 0.1236,
+   "clause_len": 8.09,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  },
+  "B": {
+   "score": 47.53,
+   "bigram_attest": 0.5842,
+   "fw_rate": 0.1275,
+   "clause_len": 10.2,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "source": "## 光和声音的速度\n\n在日常生活中，光和声音的传播速度相差极大：\n\n| 现象 | 大致传播速度 |\n|------|-",
+  "A": {
+   "score": 33.57,
+   "bigram_attest": 0.6056,
+   "fw_rate": 0.1806,
+   "clause_len": 10.29,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  },
+  "B": {
+   "score": 30.6,
+   "bigram_attest": 0.6739,
+   "fw_rate": 0.2043,
+   "clause_len": 11.62,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "# The 1815 Eruption of Mount Tambora\n\nOn 10 April 1815, Moun",
+  "A": {
+   "score": 22.63,
+   "bigram_attest": 0.3784,
+   "fw_rate": 0.0933,
+   "clause_len": 7.5,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  },
+  "B": {
+   "score": 2.76,
+   "bigram_attest": 0.3069,
+   "fw_rate": 0.098,
+   "clause_len": 14.57,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "# 等额本息还款计算\n\n某购房者向银行申请商业性个人住房贷款，本金 P = 1,000,000 元，贷款期限 30 年（",
+  "A": {
+   "score": 18.27,
+   "bigram_attest": 0.3448,
+   "fw_rate": 0.1695,
+   "clause_len": 6.56,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  },
+  "B": {
+   "score": 8.44,
+   "bigram_attest": 0.4559,
+   "fw_rate": 0.2319,
+   "clause_len": 7.67,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "# Vincent van Gogh's \"The Starry Night\"\n\nPainted in June 188",
+  "A": {
+   "score": 23.08,
+   "bigram_attest": 0.4211,
+   "fw_rate": 0.1897,
+   "clause_len": 4.83,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  },
+  "B": {
+   "score": 21.9,
+   "bigram_attest": 0.4333,
+   "fw_rate": 0.1967,
+   "clause_len": 4.69,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "source": "# 康德的定言命令\n\n伊曼努尔·康德在1785年出版的《道德形而上学奠基》中提出定言命令，作为无条件的、绝对的道德法则。",
+  "A": {
+   "score": 10.75,
+   "bigram_attest": 0.605,
+   "fw_rate": 0.275,
+   "clause_len": 7.5,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  },
+  "B": {
+   "score": 17.3,
+   "bigram_attest": 0.5956,
+   "fw_rate": 0.2263,
+   "clause_len": 8.56,
+   "vernacular": 1,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "At the 2026 London Marathon on 26 April, Kenya's Alexander M",
+  "A": {
+   "score": 41.7,
+   "bigram_attest": 0.4857,
+   "fw_rate": 0.1111,
+   "clause_len": 6.0,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  },
+  "B": {
+   "score": 26.53,
+   "bigram_attest": 0.4894,
+   "fw_rate": 0.0833,
+   "clause_len": 9.6,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [
+    "01"
+   ],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "On 14 September 2015, the two LIGO detectors observed gravit",
+  "A": {
+   "score": 43.88,
+   "bigram_attest": 0.619,
+   "fw_rate": 0.0698,
+   "clause_len": 5.38,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [
+    "1.3"
+   ],
+   "missing_keywords": [],
+   "structure_loss": {}
+  },
+  "B": {
+   "score": 40.89,
+   "bigram_attest": 0.5,
+   "fw_rate": 0.1429,
+   "clause_len": 7.0,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [
+    "1.3"
+   ],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "Under Rule 10b-5, promulgated by the Securities and Exchange",
+  "A": {
+   "score": -3.88,
+   "bigram_attest": 0.5938,
+   "fw_rate": 0.3333,
+   "clause_len": 5.5,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  },
+  "B": {
+   "score": 14.06,
+   "bigram_attest": 0.5106,
+   "fw_rate": 0.2292,
+   "clause_len": 8.0,
+   "vernacular": 0,
+   "fidelity_ok": true,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {}
+  }
+ },
+ {
+  "source": "## 2026赛季CBA季后赛半决赛 第三场\n\n辽宁本钢 108–102 广东华南虎（辽宁在七场四胜制中总比分2–1领先",
+  "A": {
+   "score": -2.32,
+   "bigram_attest": 0.2921,
+   "fw_rate": 0.0556,
+   "clause_len": 10.0,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  },
+  "B": {
+   "score": -2.41,
+   "bigram_attest": 0.3333,
+   "fw_rate": 0.0532,
+   "clause_len": 11.75,
+   "vernacular": 0,
+   "fidelity_ok": false,
+   "missing_numbers": [],
+   "missing_keywords": [],
+   "structure_loss": {
+    "headings": [
+     1,
+     0
+    ]
+   }
+  }
+ }
+]

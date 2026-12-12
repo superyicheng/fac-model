@@ -1,0 +1,42 @@
+{
+  "kind": "char-level (WordLevel over Unicode chars)",
+  "substrate": "文言文 + math only (no English/modern-Chinese prose)",
+  "vocab_size": 8877,
+  "counts": {
+    "special": 5,
+    "interface": 9,
+    "digits": 10,
+    "math_ops": 44,
+    "math_brackets": 10,
+    "math_misc": 8,
+    "greek": 57,
+    "latin_math_vars": 52,
+    "wenyan_punct": 25,
+    "hanzi": 8658
+  },
+  "hanzi_source_passages": 129412,
+  "top20_hanzi": [
+    "之",
+    "不",
+    "而",
+    "其",
+    "人",
+    "有",
+    "也",
+    "以",
+    "曰",
+    "为",
+    "者",
+    "于",
+    "一",
+    "子",
+    "中",
+    "下",
+    "东",
+    "南",
+    "水",
+    "所"
+  ],
+  "rare_hanzi_freq1": 32,
+  "note": "unk=<unk> for any glyph outside vocab. Interface tokens wire to the spatial world-state Z."
+}

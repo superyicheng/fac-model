@@ -1,0 +1,4828 @@
+{
+ "passages": 127640,
+ "frames": [
+  {
+   "frame": "X之X",
+   "count": 139536
+  },
+  {
+   "frame": "X而X",
+   "count": 90741
+  },
+  {
+   "frame": "X之",
+   "count": 79805
+  },
+  {
+   "frame": "X于X",
+   "count": 75299
+  },
+  {
+   "frame": "X其X",
+   "count": 64114
+  },
+  {
+   "frame": "X为X",
+   "count": 59533
+  },
+  {
+   "frame": "X也",
+   "count": 50492
+  },
+  {
+   "frame": "X以X",
+   "count": 48050
+  },
+  {
+   "frame": "其X",
+   "count": 41675
+  },
+  {
+   "frame": "X者",
+   "count": 38204
+  },
+  {
+   "frame": "X者X",
+   "count": 27060
+  },
+  {
+   "frame": "X之X也",
+   "count": 22521
+  },
+  {
+   "frame": "而X",
+   "count": 20835
+  },
+  {
+   "frame": "乃X",
+   "count": 20771
+  },
+  {
+   "frame": "X与X",
+   "count": 20309
+  },
+  {
+   "frame": "X所X",
+   "count": 19256
+  },
+  {
+   "frame": "以X",
+   "count": 19083
+  },
+  {
+   "frame": "X矣",
+   "count": 17219
+  },
+  {
+   "frame": "X则X",
+   "count": 15594
+  },
+  {
+   "frame": "故X",
+   "count": 15090
+  },
+  {
+   "frame": "则X",
+   "count": 14274
+  },
+  {
+   "frame": "为X",
+   "count": 12188
+  },
+  {
+   "frame": "X焉",
+   "count": 11276
+  },
+  {
+   "frame": "X而X之",
+   "count": 11169
+  },
+  {
+   "frame": "X乃X",
+   "count": 11071
+  },
+  {
+   "frame": "X皆X",
+   "count": 9983
+  },
+  {
+   "frame": "与X",
+   "count": 9473
+  },
+  {
+   "frame": "X亦X",
+   "count": 9346
+  },
+  {
+   "frame": "皆X",
+   "count": 9341
+  },
+  {
+   "frame": "于X",
+   "count": 9228
+  },
+  {
+   "frame": "即X",
+   "count": 8757
+  },
+  {
+   "frame": "X故X",
+   "count": 8535
+  },
+  {
+   "frame": "X未X",
+   "count": 8332
+  },
+  {
+   "frame": "X即X",
+   "count": 8316
+  },
+  {
+   "frame": "若X",
+   "count": 7979
+  },
+  {
+   "frame": "亦X",
+   "count": 7647
+  },
+  {
+   "frame": "既X",
+   "count": 7613
+  },
+  {
+   "frame": "X若X",
+   "count": 7582
+  },
+  {
+   "frame": "X以X之",
+   "count": 7466
+  },
+  {
+   "frame": "X夫X",
+   "count": 6718
+  },
+  {
+   "frame": "X耳",
+   "count": 6108
+  },
+  {
+   "frame": "X既X",
+   "count": 6036
+  },
+  {
+   "frame": "X于X之X",
+   "count": 5896
+  },
+  {
+   "frame": "X以为X",
+   "count": 5839
+  },
+  {
+   "frame": "X乎",
+   "count": 5651
+  },
+  {
+   "frame": "未X",
+   "count": 5116
+  },
+  {
+   "frame": "夫X",
+   "count": 4629
+  },
+  {
+   "frame": "X其X也",
+   "count": 3761
+  },
+  {
+   "frame": "X非X",
+   "count": 3714
+  },
+  {
+   "frame": "唯X",
+   "count": 3670
+  },
+  {
+   "frame": "而X之X",
+   "count": 3569
+  },
+  {
+   "frame": "且X",
+   "count": 3557
+  },
+  {
+   "frame": "X而X者",
+   "count": 3486
+  },
+  {
+   "frame": "X以X为X",
+   "count": 3480
+  },
+  {
+   "frame": "以X之",
+   "count": 3282
+  },
+  {
+   "frame": "即X也",
+   "count": 3181
+  },
+  {
+   "frame": "以X为X",
+   "count": 3005
+  },
+  {
+   "frame": "X以X之X",
+   "count": 2995
+  },
+  {
+   "frame": "X之X者",
+   "count": 2940
+  },
+  {
+   "frame": "所X",
+   "count": 2880
+  },
+  {
+   "frame": "并X",
+   "count": 2835
+  },
+  {
+   "frame": "X而X也",
+   "count": 2736
+  },
+  {
+   "frame": "X并X",
+   "count": 2721
+  },
+  {
+   "frame": "故X之X",
+   "count": 2681
+  },
+  {
+   "frame": "非X也",
+   "count": 2674
+  },
+  {
+   "frame": "则X矣",
+   "count": 2637
+  },
+  {
+   "frame": "X且X",
+   "count": 2620
+  },
+  {
+   "frame": "X为X所X",
+   "count": 2618
+  },
+  {
+   "frame": "X所X也",
+   "count": 2612
+  },
+  {
+   "frame": "X之所X",
+   "count": 2586
+  },
+  {
+   "frame": "X之以X",
+   "count": 2560
+  },
+  {
+   "frame": "X莫X",
+   "count": 2535
+  },
+  {
+   "frame": "X之X矣",
+   "count": 2376
+  },
+  {
+   "frame": "X者X之",
+   "count": 2361
+  },
+  {
+   "frame": "其X之X",
+   "count": 2285
+  },
+  {
+   "frame": "X乎X",
+   "count": 2237
+  },
+  {
+   "frame": "非X",
+   "count": 2234
+  },
+  {
+   "frame": "为X所X",
+   "count": 2215
+  },
+  {
+   "frame": "以X之X",
+   "count": 2206
+  },
+  {
+   "frame": "莫X",
+   "count": 2184
+  },
+  {
+   "frame": "则X之X",
+   "count": 2170
+  },
+  {
+   "frame": "X者也",
+   "count": 2167
+  },
+  {
+   "frame": "其X而X",
+   "count": 2163
+  },
+  {
+   "frame": "X哉",
+   "count": 2134
+  },
+  {
+   "frame": "以为X",
+   "count": 2109
+  },
+  {
+   "frame": "X耶",
+   "count": 2106
+  },
+  {
+   "frame": "故X也",
+   "count": 2067
+  },
+  {
+   "frame": "而X其X",
+   "count": 2061
+  },
+  {
+   "frame": "X为X之X",
+   "count": 2045
+  },
+  {
+   "frame": "X夫",
+   "count": 2037
+  },
+  {
+   "frame": "乃X也",
+   "count": 2029
+  },
+  {
+   "frame": "以X其X",
+   "count": 1956
+  },
+  {
+   "frame": "X以X也",
+   "count": 1946
+  },
+  {
+   "frame": "则X而X",
+   "count": 1934
+  },
+  {
+   "frame": "故X而X",
+   "count": 1934
+  },
+  {
+   "frame": "而X于X",
+   "count": 1921
+  },
+  {
+   "frame": "X之而X",
+   "count": 1905
+  },
+  {
+   "frame": "乃X之",
+   "count": 1896
+  },
+  {
+   "frame": "惟X",
+   "count": 1895
+  },
+  {
+   "frame": "X其所X",
+   "count": 1864
+  },
+  {
+   "frame": "则X也",
+   "count": 1856
+  },
+  {
+   "frame": "X故",
+   "count": 1851
+  },
+  {
+   "frame": "X而X之X",
+   "count": 1788
+  },
+  {
+   "frame": "既而X",
+   "count": 1777
+  },
+  {
+   "frame": "乃X之X",
+   "count": 1771
+  },
+  {
+   "frame": "X其X而X",
+   "count": 1762
+  },
+  {
+   "frame": "其X也",
+   "count": 1761
+  },
+  {
+   "frame": "X之所X也",
+   "count": 1761
+  },
+  {
+   "frame": "X之于X",
+   "count": 1745
+  },
+  {
+   "frame": "X于X者",
+   "count": 1723
+  },
+  {
+   "frame": "X而为X",
+   "count": 1702
+  },
+  {
+   "frame": "X为X也",
+   "count": 1684
+  },
+  {
+   "frame": "X其X之X",
+   "count": 1666
+  },
+  {
+   "frame": "而X之",
+   "count": 1646
+  },
+  {
+   "frame": "X所",
+   "count": 1640
+  },
+  {
+   "frame": "X而X其X",
+   "count": 1604
+  },
+  {
+   "frame": "X以X其X",
+   "count": 1597
+  },
+  {
+   "frame": "X者X也",
+   "count": 1570
+  },
+  {
+   "frame": "X于X也",
+   "count": 1543
+  },
+  {
+   "frame": "X之X而X",
+   "count": 1512
+  },
+  {
+   "frame": "X而X焉",
+   "count": 1505
+  },
+  {
+   "frame": "其X者",
+   "count": 1495
+  },
+  {
+   "frame": "所以X也",
+   "count": 1481
+  },
+  {
+   "frame": "X其X者",
+   "count": 1463
+  },
+  {
+   "frame": "乃X而X",
+   "count": 1439
+  },
+  {
+   "frame": "X为之X",
+   "count": 1426
+  },
+  {
+   "frame": "X亦X之",
+   "count": 1369
+  },
+  {
+   "frame": "夫X之X",
+   "count": 1368
+  },
+  {
+   "frame": "其X为X",
+   "count": 1366
+  },
+  {
+   "frame": "X之X之X",
+   "count": 1365
+  },
+  {
+   "frame": "为X之X",
+   "count": 1347
+  },
+  {
+   "frame": "X而X于X",
+   "count": 1340
+  },
+  {
+   "frame": "X之为X",
+   "count": 1266
+  },
+  {
+   "frame": "亦X也",
+   "count": 1260
+  },
+  {
+   "frame": "X者X之X",
+   "count": 1238
+  },
+  {
+   "frame": "以X于X",
+   "count": 1225
+  },
+  {
+   "frame": "X于其X",
+   "count": 1190
+  },
+  {
+   "frame": "而X也",
+   "count": 1185
+  },
+  {
+   "frame": "X咸X",
+   "count": 1176
+  },
+  {
+   "frame": "毋X",
+   "count": 1173
+  },
+  {
+   "frame": "X其故",
+   "count": 1171
+  },
+  {
+   "frame": "X而X矣",
+   "count": 1169
+  },
+  {
+   "frame": "X则X之",
+   "count": 1156
+  },
+  {
+   "frame": "即X之X也",
+   "count": 1152
+  },
+  {
+   "frame": "X之X于X",
+   "count": 1138
+  },
+  {
+   "frame": "X以X于X",
+   "count": 1129
+  },
+  {
+   "frame": "X则X矣",
+   "count": 1110
+  },
+  {
+   "frame": "X勿X",
+   "count": 1101
+  },
+  {
+   "frame": "X即X也",
+   "count": 1090
+  },
+  {
+   "frame": "若X之X",
+   "count": 1065
+  },
+  {
+   "frame": "其X于X",
+   "count": 1057
+  },
+  {
+   "frame": "所以X",
+   "count": 1042
+  },
+  {
+   "frame": "咸X",
+   "count": 1040
+  },
+  {
+   "frame": "X者X而X",
+   "count": 1038
+  },
+  {
+   "frame": "X为X之",
+   "count": 1033
+  },
+  {
+   "frame": "X与之X",
+   "count": 1031
+  },
+  {
+   "frame": "X所X者",
+   "count": 1030
+  },
+  {
+   "frame": "亦X之X",
+   "count": 1026
+  },
+  {
+   "frame": "X也X",
+   "count": 1025
+  },
+  {
+   "frame": "乃X其X",
+   "count": 1001
+  },
+  {
+   "frame": "以X也",
+   "count": 998
+  },
+  {
+   "frame": "若X者",
+   "count": 995
+  },
+  {
+   "frame": "勿X",
+   "count": 979
+  },
+  {
+   "frame": "乃X于X",
+   "count": 972
+  },
+  {
+   "frame": "而X以X",
+   "count": 969
+  },
+  {
+   "frame": "即X之X",
+   "count": 969
+  },
+  {
+   "frame": "X皆X之",
+   "count": 962
+  },
+  {
+   "frame": "其X之",
+   "count": 958
+  },
+  {
+   "frame": "X所X之X",
+   "count": 956
+  },
+  {
+   "frame": "X非X也",
+   "count": 945
+  },
+  {
+   "frame": "所X者",
+   "count": 942
+  },
+  {
+   "frame": "X以X者",
+   "count": 935
+  },
+  {
+   "frame": "X者X于X",
+   "count": 930
+  },
+  {
+   "frame": "X之X者也",
+   "count": 927
+  },
+  {
+   "frame": "而X者",
+   "count": 923
+  },
+  {
+   "frame": "其X亦X",
+   "count": 920
+  },
+  {
+   "frame": "X者为X",
+   "count": 912
+  },
+  {
+   "frame": "X以X而X",
+   "count": 911
+  },
+  {
+   "frame": "X之X之",
+   "count": 909
+  },
+  {
+   "frame": "X其X矣",
+   "count": 904
+  },
+  {
+   "frame": "夫X者",
+   "count": 901
+  },
+  {
+   "frame": "X之X焉",
+   "count": 900
+  },
+  {
+   "frame": "X为X矣",
+   "count": 899
+  },
+  {
+   "frame": "则X之X也",
+   "count": 895
+  },
+  {
+   "frame": "皆X之X",
+   "count": 880
+  },
+  {
+   "frame": "皆X也",
+   "count": 875
+  },
+  {
+   "frame": "X为X者",
+   "count": 875
+  },
+  {
+   "frame": "即X之",
+   "count": 872
+  },
+  {
+   "frame": "故X者",
+   "count": 871
+  },
+  {
+   "frame": "则X于X",
+   "count": 862
+  },
+  {
+   "frame": "X於X",
+   "count": 862
+  },
+  {
+   "frame": "而X为X",
+   "count": 859
+  },
+  {
+   "frame": "X弗X",
+   "count": 856
+  },
+  {
+   "frame": "X为",
+   "count": 849
+  },
+  {
+   "frame": "而X焉",
+   "count": 848
+  },
+  {
+   "frame": "故X之",
+   "count": 848
+  },
+  {
+   "frame": "X者X其X",
+   "count": 842
+  },
+  {
+   "frame": "则X之",
+   "count": 823
+  },
+  {
+   "frame": "X之则X",
+   "count": 820
+  },
+  {
+   "frame": "X于X矣",
+   "count": 819
+  },
+  {
+   "frame": "X邪",
+   "count": 816
+  },
+  {
+   "frame": "X之X以X",
+   "count": 798
+  },
+  {
+   "frame": "X则X而X",
+   "count": 788
+  },
+  {
+   "frame": "其X皆X",
+   "count": 785
+  },
+  {
+   "frame": "故X于X",
+   "count": 776
+  },
+  {
+   "frame": "X其X之",
+   "count": 762
+  },
+  {
+   "frame": "于X之X",
+   "count": 757
+  },
+  {
+   "frame": "为之X",
+   "count": 755
+  },
+  {
+   "frame": "非也",
+   "count": 740
+  },
+  {
+   "frame": "X于X而X",
+   "count": 738
+  },
+  {
+   "frame": "X于X之",
+   "count": 736
+  },
+  {
+   "frame": "X之X为X",
+   "count": 736
+  },
+  {
+   "frame": "故X以X",
+   "count": 724
+  },
+  {
+   "frame": "X唯X",
+   "count": 724
+  },
+  {
+   "frame": "X斯X",
+   "count": 724
+  },
+  {
+   "frame": "X与",
+   "count": 719
+  },
+  {
+   "frame": "X与X之X",
+   "count": 713
+  },
+  {
+   "frame": "未X也",
+   "count": 711
+  },
+  {
+   "frame": "X而X者X",
+   "count": 706
+  },
+  {
+   "frame": "其X以X",
+   "count": 706
+  },
+  {
+   "frame": "X也者",
+   "count": 704
+  },
+  {
+   "frame": "所X也",
+   "count": 702
+  },
+  {
+   "frame": "X则X之X",
+   "count": 701
+  },
+  {
+   "frame": "X乃X之",
+   "count": 698
+  },
+  {
+   "frame": "非X之X也",
+   "count": 689
+  },
+  {
+   "frame": "亦X之",
+   "count": 681
+  },
+  {
+   "frame": "X即X之X",
+   "count": 678
+  },
+  {
+   "frame": "则X其X",
+   "count": 676
+  },
+  {
+   "frame": "以其X",
+   "count": 672
+  },
+  {
+   "frame": "皆X之",
+   "count": 668
+  },
+  {
+   "frame": "X毋X",
+   "count": 665
+  },
+  {
+   "frame": "X以X矣",
+   "count": 663
+  },
+  {
+   "frame": "故X之X也",
+   "count": 663
+  },
+  {
+   "frame": "X惟X",
+   "count": 660
+  },
+  {
+   "frame": "X之矣",
+   "count": 660
+  },
+  {
+   "frame": "而X矣",
+   "count": 655
+  },
+  {
+   "frame": "X之为X也",
+   "count": 654
+  },
+  {
+   "frame": "其X矣",
+   "count": 648
+  },
+  {
+   "frame": "X之也",
+   "count": 648
+  },
+  {
+   "frame": "故X为X",
+   "count": 643
+  },
+  {
+   "frame": "X以其X",
+   "count": 634
+  },
+  {
+   "frame": "故X其X",
+   "count": 626
+  },
+  {
+   "frame": "非X之X",
+   "count": 623
+  },
+  {
+   "frame": "X与X之",
+   "count": 619
+  },
+  {
+   "frame": "与X之X",
+   "count": 614
+  },
+  {
+   "frame": "而X之X也",
+   "count": 612
+  },
+  {
+   "frame": "X乃X之X",
+   "count": 610
+  },
+  {
+   "frame": "X之X其X",
+   "count": 608
+  },
+  {
+   "frame": "X邪X",
+   "count": 602
+  },
+  {
+   "frame": "乃X之X也",
+   "count": 600
+  },
+  {
+   "frame": "非X所X",
+   "count": 599
+  },
+  {
+   "frame": "X者X以X",
+   "count": 596
+  },
+  {
+   "frame": "则X以X",
+   "count": 590
+  },
+  {
+   "frame": "与之X",
+   "count": 588
+  },
+  {
+   "frame": "乃X为X",
+   "count": 588
+  },
+  {
+   "frame": "X则X也",
+   "count": 588
+  },
+  {
+   "frame": "X若",
+   "count": 574
+  },
+  {
+   "frame": "X之者",
+   "count": 574
+  },
+  {
+   "frame": "X未X也",
+   "count": 574
+  },
+  {
+   "frame": "即X矣",
+   "count": 574
+  },
+  {
+   "frame": "为X者",
+   "count": 568
+  },
+  {
+   "frame": "X其X于X",
+   "count": 563
+  },
+  {
+   "frame": "亦X之X也",
+   "count": 562
+  },
+  {
+   "frame": "X与X为X",
+   "count": 561
+  },
+  {
+   "frame": "夫X而X",
+   "count": 558
+  },
+  {
+   "frame": "X故也",
+   "count": 558
+  },
+  {
+   "frame": "X若X之X",
+   "count": 553
+  },
+  {
+   "frame": "X耳X",
+   "count": 552
+  },
+  {
+   "frame": "X其X乎",
+   "count": 544
+  },
+  {
+   "frame": "于X之",
+   "count": 541
+  },
+  {
+   "frame": "其X即X",
+   "count": 541
+  },
+  {
+   "frame": "皆X其X",
+   "count": 538
+  },
+  {
+   "frame": "X之X者X",
+   "count": 537
+  },
+  {
+   "frame": "其X乎",
+   "count": 537
+  },
+  {
+   "frame": "故X耳",
+   "count": 535
+  },
+  {
+   "frame": "X其X而X其X",
+   "count": 533
+  },
+  {
+   "frame": "乃以X",
+   "count": 530
+  },
+  {
+   "frame": "X其X为X",
+   "count": 528
+  },
+  {
+   "frame": "X亦X矣",
+   "count": 526
+  },
+  {
+   "frame": "其X则X",
+   "count": 524
+  },
+  {
+   "frame": "而X者X",
+   "count": 522
+  },
+  {
+   "frame": "X则X于X",
+   "count": 517
+  },
+  {
+   "frame": "X即X之",
+   "count": 516
+  },
+  {
+   "frame": "X其X而X之",
+   "count": 515
+  },
+  {
+   "frame": "X与X于X",
+   "count": 513
+  },
+  {
+   "frame": "X与X也",
+   "count": 510
+  },
+  {
+   "frame": "X亦X乎",
+   "count": 509
+  },
+  {
+   "frame": "所X之X",
+   "count": 506
+  },
+  {
+   "frame": "其X与X",
+   "count": 505
+  },
+  {
+   "frame": "X与之",
+   "count": 498
+  },
+  {
+   "frame": "X者皆X",
+   "count": 498
+  },
+  {
+   "frame": "X为X而X",
+   "count": 491
+  },
+  {
+   "frame": "X非X之X",
+   "count": 490
+  },
+  {
+   "frame": "以X者",
+   "count": 489
+  },
+  {
+   "frame": "亦X矣",
+   "count": 489
+  },
+  {
+   "frame": "X之者X",
+   "count": 488
+  },
+  {
+   "frame": "X之X乎",
+   "count": 488
+  },
+  {
+   "frame": "即X而X",
+   "count": 486
+  },
+  {
+   "frame": "莫X其X",
+   "count": 484
+  },
+  {
+   "frame": "X以X焉",
+   "count": 481
+  }
+ ],
+ "verbs_after_connective": [
+  {
+   "verb": "不",
+   "count": 23538
+  },
+  {
+   "verb": "去",
+   "count": 6777
+  },
+  {
+   "verb": "为",
+   "count": 6621
+  },
+  {
+   "verb": "东",
+   "count": 5958
+  },
+  {
+   "verb": "下",
+   "count": 5812
+  },
+  {
+   "verb": "无",
+   "count": 5729
+  },
+  {
+   "verb": "西",
+   "count": 5401
+  },
+  {
+   "verb": "出",
+   "count": 5081
+  },
+  {
+   "verb": "以",
+   "count": 4954
+  },
+  {
+   "verb": "南",
+   "count": 4925
+  },
+  {
+   "verb": "有",
+   "count": 4713
+  },
+  {
+   "verb": "北",
+   "count": 4289
+  },
+  {
+   "verb": "已",
+   "count": 4247
+  },
+  {
+   "verb": "上",
+   "count": 4092
+  },
+  {
+   "verb": "入",
+   "count": 3997
+  },
+  {
+   "verb": "后",
+   "count": 3713
+  },
+  {
+   "verb": "行",
+   "count": 3676
+  },
+  {
+   "verb": "至",
+   "count": 3551
+  },
+  {
+   "verb": "民",
+   "count": 3246
+  },
+  {
+   "verb": "死",
+   "count": 2858
+  },
+  {
+   "verb": "天",
+   "count": 2825
+  },
+  {
+   "verb": "得",
+   "count": 2701
+  },
+  {
+   "verb": "是",
+   "count": 2686
+  },
+  {
+   "verb": "从",
+   "count": 2444
+  },
+  {
+   "verb": "与",
+   "count": 2421
+  },
+  {
+   "verb": "大",
+   "count": 2417
+  },
+  {
+   "verb": "成",
+   "count": 2299
+  },
+  {
+   "verb": "止",
+   "count": 2254
+  },
+  {
+   "verb": "令",
+   "count": 2185
+  },
+  {
+   "verb": "复",
+   "count": 2147
+  },
+  {
+   "verb": "其",
+   "count": 2121
+  },
+  {
+   "verb": "知",
+   "count": 2108
+  },
+  {
+   "verb": "见",
+   "count": 2083
+  },
+  {
+   "verb": "此",
+   "count": 2009
+  },
+  {
+   "verb": "可",
+   "count": 1997
+  },
+  {
+   "verb": "来",
+   "count": 1989
+  },
+  {
+   "verb": "自",
+   "count": 1947
+  },
+  {
+   "verb": "命",
+   "count": 1927
+  },
+  {
+   "verb": "曰",
+   "count": 1866
+  },
+  {
+   "verb": "问",
+   "count": 1772
+  },
+  {
+   "verb": "卒",
+   "count": 1684
+  },
+  {
+   "verb": "归",
+   "count": 1659
+  },
+  {
+   "verb": "言",
+   "count": 1599
+  },
+  {
+   "verb": "能",
+   "count": 1468
+  },
+  {
+   "verb": "一",
+   "count": 1428
+  },
+  {
+   "verb": "起",
+   "count": 1424
+  },
+  {
+   "verb": "人",
+   "count": 1422
+  },
+  {
+   "verb": "食",
+   "count": 1386
+  },
+  {
+   "verb": "立",
+   "count": 1358
+  },
+  {
+   "verb": "生",
+   "count": 1335
+  },
+  {
+   "verb": "前",
+   "count": 1309
+  },
+  {
+   "verb": "取",
+   "count": 1307
+  },
+  {
+   "verb": "于",
+   "count": 1304
+  },
+  {
+   "verb": "国",
+   "count": 1300
+  },
+  {
+   "verb": "使",
+   "count": 1274
+  },
+  {
+   "verb": "中",
+   "count": 1251
+  },
+  {
+   "verb": "求",
+   "count": 1230
+  },
+  {
+   "verb": "还",
+   "count": 1221
+  },
+  {
+   "verb": "坐",
+   "count": 1194
+  },
+  {
+   "verb": "往",
+   "count": 1179
+  },
+  {
+   "verb": "未",
+   "count": 1159
+  },
+  {
+   "verb": "谓",
+   "count": 1135
+  },
+  {
+   "verb": "欲",
+   "count": 1130
+  },
+  {
+   "verb": "必",
+   "count": 1109
+  },
+  {
+   "verb": "所",
+   "count": 1088
+  },
+  {
+   "verb": "相",
+   "count": 1060
+  },
+  {
+   "verb": "进",
+   "count": 1034
+  },
+  {
+   "verb": "非",
+   "count": 1009
+  },
+  {
+   "verb": "失",
+   "count": 997
+  },
+  {
+   "verb": "登",
+   "count": 973
+  },
+  {
+   "verb": "退",
+   "count": 964
+  },
+  {
+   "verb": "位",
+   "count": 964
+  },
+  {
+   "verb": "绝",
+   "count": 937
+  },
+  {
+   "verb": "治",
+   "count": 935
+  },
+  {
+   "verb": "反",
+   "count": 877
+  },
+  {
+   "verb": "君",
+   "count": 875
+  },
+  {
+   "verb": "石",
+   "count": 873
+  },
+  {
+   "verb": "别",
+   "count": 859
+  },
+  {
+   "verb": "云",
+   "count": 851
+  },
+  {
+   "verb": "走",
+   "count": 843
+  },
+  {
+   "verb": "又",
+   "count": 837
+  },
+  {
+   "verb": "用",
+   "count": 832
+  },
+  {
+   "verb": "遣",
+   "count": 826
+  },
+  {
+   "verb": "水",
+   "count": 826
+  },
+  {
+   "verb": "愈",
+   "count": 814
+  },
+  {
+   "verb": "饮",
+   "count": 809
+  },
+  {
+   "verb": "发",
+   "count": 809
+  },
+  {
+   "verb": "随",
+   "count": 809
+  },
+  {
+   "verb": "居",
+   "count": 801
+  },
+  {
+   "verb": "灭",
+   "count": 789
+  },
+  {
+   "verb": "同",
+   "count": 786
+  },
+  {
+   "verb": "杀",
+   "count": 766
+  },
+  {
+   "verb": "过",
+   "count": 758
+  },
+  {
+   "verb": "返",
+   "count": 749
+  },
+  {
+   "verb": "今",
+   "count": 729
+  },
+  {
+   "verb": "亡",
+   "count": 728
+  },
+  {
+   "verb": "弗",
+   "count": 726
+  },
+  {
+   "verb": "莫",
+   "count": 712
+  },
+  {
+   "verb": "当",
+   "count": 711
+  },
+  {
+   "verb": "乱",
+   "count": 711
+  },
+  {
+   "verb": "事",
+   "count": 711
+  },
+  {
+   "verb": "召",
+   "count": 710
+  },
+  {
+   "verb": "名",
+   "count": 697
+  },
+  {
+   "verb": "循",
+   "count": 695
+  },
+  {
+   "verb": "尽",
+   "count": 690
+  },
+  {
+   "verb": "终",
+   "count": 678
+  },
+  {
+   "verb": "好",
+   "count": 669
+  },
+  {
+   "verb": "易",
+   "count": 664
+  },
+  {
+   "verb": "百",
+   "count": 662
+  },
+  {
+   "verb": "先",
+   "count": 661
+  },
+  {
+   "verb": "就",
+   "count": 660
+  },
+  {
+   "verb": "拜",
+   "count": 654
+  },
+  {
+   "verb": "臣",
+   "count": 642
+  },
+  {
+   "verb": "皆",
+   "count": 639
+  },
+  {
+   "verb": "在",
+   "count": 638
+  },
+  {
+   "verb": "王",
+   "count": 636
+  },
+  {
+   "verb": "如",
+   "count": 632
+  },
+  {
+   "verb": "万",
+   "count": 631
+  },
+  {
+   "verb": "趋",
+   "count": 624
+  },
+  {
+   "verb": "引",
+   "count": 624
+  },
+  {
+   "verb": "视",
+   "count": 621
+  },
+  {
+   "verb": "告",
+   "count": 621
+  },
+  {
+   "verb": "笑",
+   "count": 620
+  },
+  {
+   "verb": "日",
+   "count": 619
+  },
+  {
+   "verb": "高",
+   "count": 616
+  },
+  {
+   "verb": "叹",
+   "count": 611
+  },
+  {
+   "verb": "由",
+   "count": 611
+  },
+  {
+   "verb": "三",
+   "count": 610
+  },
+  {
+   "verb": "长",
+   "count": 610
+  },
+  {
+   "verb": "作",
+   "count": 607
+  },
+  {
+   "verb": "白",
+   "count": 607
+  },
+  {
+   "verb": "具",
+   "count": 602
+  },
+  {
+   "verb": "多",
+   "count": 597
+  },
+  {
+   "verb": "致",
+   "count": 584
+  },
+  {
+   "verb": "解",
+   "count": 582
+  },
+  {
+   "verb": "请",
+   "count": 579
+  },
+  {
+   "verb": "明",
+   "count": 571
+  },
+  {
+   "verb": "受",
+   "count": 568
+  },
+  {
+   "verb": "神",
+   "count": 568
+  },
+  {
+   "verb": "道",
+   "count": 564
+  },
+  {
+   "verb": "转",
+   "count": 561
+  },
+  {
+   "verb": "观",
+   "count": 554
+  },
+  {
+   "verb": "苏",
+   "count": 553
+  },
+  {
+   "verb": "合",
+   "count": 546
+  },
+  {
+   "verb": "平",
+   "count": 541
+  },
+  {
+   "verb": "举",
+   "count": 538
+  },
+  {
+   "verb": "重",
+   "count": 536
+  },
+  {
+   "verb": "闻",
+   "count": 534
+  },
+  {
+   "verb": "子",
+   "count": 533
+  },
+  {
+   "verb": "身",
+   "count": 523
+  },
+  {
+   "verb": "开",
+   "count": 520
+  },
+  {
+   "verb": "主",
+   "count": 512
+  },
+  {
+   "verb": "留",
+   "count": 512
+  },
+  {
+   "verb": "山",
+   "count": 512
+  },
+  {
+   "verb": "将",
+   "count": 503
+  },
+  {
+   "verb": "应",
+   "count": 503
+  },
+  {
+   "verb": "独",
+   "count": 498
+  },
+  {
+   "verb": "舍",
+   "count": 495
+  },
+  {
+   "verb": "辞",
+   "count": 482
+  },
+  {
+   "verb": "卧",
+   "count": 479
+  },
+  {
+   "verb": "轻",
+   "count": 478
+  },
+  {
+   "verb": "路",
+   "count": 476
+  },
+  {
+   "verb": "听",
+   "count": 474
+  },
+  {
+   "verb": "内",
+   "count": 473
+  },
+  {
+   "verb": "小",
+   "count": 473
+  },
+  {
+   "verb": "外",
+   "count": 470
+  },
+  {
+   "verb": "放",
+   "count": 469
+  },
+  {
+   "verb": "飞",
+   "count": 466
+  },
+  {
+   "verb": "通",
+   "count": 465
+  },
+  {
+   "verb": "两",
+   "count": 464
+  },
+  {
+   "verb": "心",
+   "count": 459
+  },
+  {
+   "verb": "动",
+   "count": 447
+  },
+  {
+   "verb": "难",
+   "count": 444
+  },
+  {
+   "verb": "群",
+   "count": 443
+  },
+  {
+   "verb": "利",
+   "count": 443
+  },
+  {
+   "verb": "恶",
+   "count": 443
+  },
+  {
+   "verb": "吾",
+   "count": 439
+  },
+  {
+   "verb": "众",
+   "count": 438
+  },
+  {
+   "verb": "土",
+   "count": 438
+  },
+  {
+   "verb": "回",
+   "count": 433
+  },
+  {
+   "verb": "分",
+   "count": 433
+  },
+  {
+   "verb": "远",
+   "count": 430
+  },
+  {
+   "verb": "四",
+   "count": 429
+  },
+  {
+   "verb": "呼",
+   "count": 428
+  },
+  {
+   "verb": "异",
+   "count": 426
+  },
+  {
+   "verb": "置",
+   "count": 423
+  },
+  {
+   "verb": "赏",
+   "count": 418
+  },
+  {
+   "verb": "正",
+   "count": 418
+  },
+  {
+   "verb": "左",
+   "count": 418
+  },
+  {
+   "verb": "逾",
+   "count": 416
+  },
+  {
+   "verb": "抵",
+   "count": 416
+  },
+  {
+   "verb": "弃",
+   "count": 415
+  },
+  {
+   "verb": "深",
+   "count": 414
+  },
+  {
+   "verb": "语",
+   "count": 413
+  },
+  {
+   "verb": "贵",
+   "count": 413
+  },
+  {
+   "verb": "升",
+   "count": 413
+  },
+  {
+   "verb": "士",
+   "count": 411
+  },
+  {
+   "verb": "共",
+   "count": 411
+  },
+  {
+   "verb": "二",
+   "count": 411
+  },
+  {
+   "verb": "更",
+   "count": 409
+  },
+  {
+   "verb": "实",
+   "count": 405
+  },
+  {
+   "verb": "对",
+   "count": 405
+  },
+  {
+   "verb": "安",
+   "count": 401
+  },
+  {
+   "verb": "化",
+   "count": 399
+  },
+  {
+   "verb": "授",
+   "count": 399
+  },
+  {
+   "verb": "乐",
+   "count": 399
+  },
+  {
+   "verb": "渡",
+   "count": 398
+  },
+  {
+   "verb": "五",
+   "count": 394
+  },
+  {
+   "verb": "文",
+   "count": 392
+  },
+  {
+   "verb": "祭",
+   "count": 392
+  },
+  {
+   "verb": "礼",
+   "count": 391
+  },
+  {
+   "verb": "活",
+   "count": 391
+  },
+  {
+   "verb": "修",
+   "count": 384
+  },
+  {
+   "verb": "忘",
+   "count": 383
+  },
+  {
+   "verb": "饭",
+   "count": 383
+  },
+  {
+   "verb": "世",
+   "count": 379
+  },
+  {
+   "verb": "乘",
+   "count": 377
+  },
+  {
+   "verb": "龙",
+   "count": 377
+  },
+  {
+   "verb": "右",
+   "count": 376
+  },
+  {
+   "verb": "余",
+   "count": 375
+  },
+  {
+   "verb": "亲",
+   "count": 372
+  },
+  {
+   "verb": "强",
+   "count": 371
+  },
+  {
+   "verb": "望",
+   "count": 371
+  },
+  {
+   "verb": "犹",
+   "count": 368
+  },
+  {
+   "verb": "奸",
+   "count": 366
+  },
+  {
+   "verb": "谢",
+   "count": 366
+  },
+  {
+   "verb": "朝",
+   "count": 366
+  },
+  {
+   "verb": "洞",
+   "count": 361
+  },
+  {
+   "verb": "我",
+   "count": 359
+  },
+  {
+   "verb": "服",
+   "count": 358
+  },
+  {
+   "verb": "任",
+   "count": 358
+  },
+  {
+   "verb": "近",
+   "count": 358
+  },
+  {
+   "verb": "执",
+   "count": 353
+  },
+  {
+   "verb": "流",
+   "count": 352
+  },
+  {
+   "verb": "信",
+   "count": 351
+  },
+  {
+   "verb": "功",
+   "count": 349
+  },
+  {
+   "verb": "诛",
+   "count": 349
+  },
+  {
+   "verb": "兵",
+   "count": 349
+  },
+  {
+   "verb": "歌",
+   "count": 347
+  },
+  {
+   "verb": "持",
+   "count": 344
+  },
+  {
+   "verb": "志",
+   "count": 343
+  },
+  {
+   "verb": "制",
+   "count": 342
+  },
+  {
+   "verb": "指",
+   "count": 341
+  },
+  {
+   "verb": "降",
+   "count": 340
+  },
+  {
+   "verb": "度",
+   "count": 338
+  },
+  {
+   "verb": "哭",
+   "count": 337
+  },
+  {
+   "verb": "惊",
+   "count": 337
+  },
+  {
+   "verb": "宿",
+   "count": 335
+  },
+  {
+   "verb": "藏",
+   "count": 333
+  },
+  {
+   "verb": "待",
+   "count": 332
+  },
+  {
+   "verb": "没",
+   "count": 331
+  },
+  {
+   "verb": "清",
+   "count": 330
+  },
+  {
+   "verb": "免",
+   "count": 330
+  },
+  {
+   "verb": "书",
+   "count": 328
+  },
+  {
+   "verb": "勿",
+   "count": 326
+  },
+  {
+   "verb": "便",
+   "count": 326
+  },
+  {
+   "verb": "被",
+   "count": 325
+  },
+  {
+   "verb": "金",
+   "count": 324
+  },
+  {
+   "verb": "获",
+   "count": 323
+  },
+  {
+   "verb": "足",
+   "count": 323
+  },
+  {
+   "verb": "地",
+   "count": 322
+  },
+  {
+   "verb": "称",
+   "count": 322
+  },
+  {
+   "verb": "教",
+   "count": 319
+  },
+  {
+   "verb": "觉",
+   "count": 318
+  },
+  {
+   "verb": "少",
+   "count": 318
+  },
+  {
+   "verb": "数",
+   "count": 318
+  },
+  {
+   "verb": "说",
+   "count": 315
+  },
+  {
+   "verb": "古",
+   "count": 315
+  },
+  {
+   "verb": "张",
+   "count": 311
+  },
+  {
+   "verb": "散",
+   "count": 308
+  },
+  {
+   "verb": "黄",
+   "count": 307
+  },
+  {
+   "verb": "守",
+   "count": 307
+  },
+  {
+   "verb": "及",
+   "count": 306
+  },
+  {
+   "verb": "送",
+   "count": 305
+  },
+  {
+   "verb": "注",
+   "count": 305
+  },
+  {
+   "verb": "直",
+   "count": 304
+  },
+  {
+   "verb": "向",
+   "count": 304
+  },
+  {
+   "verb": "驰",
+   "count": 304
+  },
+  {
+   "verb": "甚",
+   "count": 303
+  },
+  {
+   "verb": "寤",
+   "count": 302
+  },
+  {
+   "verb": "诣",
+   "count": 301
+  },
+  {
+   "verb": "何",
+   "count": 301
+  },
+  {
+   "verb": "富",
+   "count": 301
+  },
+  {
+   "verb": "设",
+   "count": 300
+  },
+  {
+   "verb": "亦",
+   "count": 300
+  },
+  {
+   "verb": "雨",
+   "count": 300
+  },
+  {
+   "verb": "之",
+   "count": 299
+  },
+  {
+   "verb": "思",
+   "count": 296
+  },
+  {
+   "verb": "许",
+   "count": 296
+  },
+  {
+   "verb": "折",
+   "count": 294
+  },
+  {
+   "verb": "改",
+   "count": 292
+  },
+  {
+   "verb": "齐",
+   "count": 292
+  },
+  {
+   "verb": "变",
+   "count": 291
+  },
+  {
+   "verb": "达",
+   "count": 290
+  },
+  {
+   "verb": "断",
+   "count": 290
+  },
+  {
+   "verb": "家",
+   "count": 288
+  },
+  {
+   "verb": "投",
+   "count": 287
+  },
+  {
+   "verb": "危",
+   "count": 287
+  },
+  {
+   "verb": "释",
+   "count": 285
+  },
+  {
+   "verb": "收",
+   "count": 285
+  },
+  {
+   "verb": "坠",
+   "count": 284
+  },
+  {
+   "verb": "公",
+   "count": 283
+  },
+  {
+   "verb": "俟",
+   "count": 281
+  },
+  {
+   "verb": "太",
+   "count": 280
+  },
+  {
+   "verb": "攻",
+   "count": 278
+  },
+  {
+   "verb": "况",
+   "count": 277
+  },
+  {
+   "verb": "各",
+   "count": 277
+  },
+  {
+   "verb": "威",
+   "count": 277
+  },
+  {
+   "verb": "诸",
+   "count": 276
+  },
+  {
+   "verb": "胜",
+   "count": 275
+  },
+  {
+   "verb": "即",
+   "count": 275
+  },
+  {
+   "verb": "泣",
+   "count": 274
+  },
+  {
+   "verb": "物",
+   "count": 274
+  },
+  {
+   "verb": "风",
+   "count": 274
+  },
+  {
+   "verb": "却",
+   "count": 273
+  },
+  {
+   "verb": "益",
+   "count": 272
+  },
+  {
+   "verb": "寝",
+   "count": 270
+  },
+  {
+   "verb": "延",
+   "count": 270
+  },
+  {
+   "verb": "时",
+   "count": 269
+  },
+  {
+   "verb": "横",
+   "count": 269
+  },
+  {
+   "verb": "衣",
+   "count": 269
+  },
+  {
+   "verb": "击",
+   "count": 267
+  },
+  {
+   "verb": "潜",
+   "count": 266
+  },
+  {
+   "verb": "方",
+   "count": 266
+  },
+  {
+   "verb": "遂",
+   "count": 265
+  },
+  {
+   "verb": "阴",
+   "count": 265
+  },
+  {
+   "verb": "江",
+   "count": 265
+  },
+  {
+   "verb": "奏",
+   "count": 264
+  },
+  {
+   "verb": "草",
+   "count": 263
+  },
+  {
+   "verb": "乃",
+   "count": 260
+  },
+  {
+   "verb": "始",
+   "count": 260
+  },
+  {
+   "verb": "移",
+   "count": 259
+  },
+  {
+   "verb": "稍",
+   "count": 259
+  },
+  {
+   "verb": "战",
+   "count": 259
+  },
+  {
+   "verb": "焚",
+   "count": 258
+  },
+  {
+   "verb": "隐",
+   "count": 257
+  },
+  {
+   "verb": "废",
+   "count": 255
+  },
+  {
+   "verb": "固",
+   "count": 254
+  },
+  {
+   "verb": "俱",
+   "count": 252
+  },
+  {
+   "verb": "喜",
+   "count": 252
+  },
+  {
+   "verb": "游",
+   "count": 251
+  },
+  {
+   "verb": "法",
+   "count": 251
+  },
+  {
+   "verb": "罢",
+   "count": 250
+  },
+  {
+   "verb": "顾",
+   "count": 250
+  },
+  {
+   "verb": "伐",
+   "count": 250
+  },
+  {
+   "verb": "暴",
+   "count": 249
+  },
+  {
+   "verb": "献",
+   "count": 247
+  },
+  {
+   "verb": "封",
+   "count": 247
+  },
+  {
+   "verb": "加",
+   "count": 247
+  },
+  {
+   "verb": "老",
+   "count": 246
+  },
+  {
+   "verb": "夫",
+   "count": 246
+  },
+  {
+   "verb": "城",
+   "count": 246
+  },
+  {
+   "verb": "官",
+   "count": 244
+  },
+  {
+   "verb": "穷",
+   "count": 244
+  },
+  {
+   "verb": "敬",
+   "count": 242
+  },
+  {
+   "verb": "州",
+   "count": 240
+  },
+  {
+   "verb": "尔",
+   "count": 238
+  },
+  {
+   "verb": "梦",
+   "count": 238
+  },
+  {
+   "verb": "形",
+   "count": 238
+  },
+  {
+   "verb": "迁",
+   "count": 237
+  },
+  {
+   "verb": "义",
+   "count": 236
+  },
+  {
+   "verb": "常",
+   "count": 236
+  },
+  {
+   "verb": "越",
+   "count": 236
+  },
+  {
+   "verb": "结",
+   "count": 235
+  },
+  {
+   "verb": "谋",
+   "count": 234
+  },
+  {
+   "verb": "爱",
+   "count": 232
+  },
+  {
+   "verb": "渐",
+   "count": 232
+  },
+  {
+   "verb": "陈",
+   "count": 231
+  },
+  {
+   "verb": "私",
+   "count": 231
+  },
+  {
+   "verb": "怒",
+   "count": 230
+  },
+  {
+   "verb": "厚",
+   "count": 230
+  },
+  {
+   "verb": "葬",
+   "count": 230
+  },
+  {
+   "verb": "新",
+   "count": 228
+  },
+  {
+   "verb": "九",
+   "count": 227
+  },
+  {
+   "verb": "因",
+   "count": 226
+  },
+  {
+   "verb": "造",
+   "count": 226
+  },
+  {
+   "verb": "遇",
+   "count": 226
+  },
+  {
+   "verb": "停",
+   "count": 225
+  },
+  {
+   "verb": "败",
+   "count": 225
+  },
+  {
+   "verb": "贤",
+   "count": 224
+  },
+  {
+   "verb": "和",
+   "count": 224
+  },
+  {
+   "verb": "学",
+   "count": 223
+  },
+  {
+   "verb": "争",
+   "count": 223
+  },
+  {
+   "verb": "刑",
+   "count": 223
+  },
+  {
+   "verb": "适",
+   "count": 223
+  },
+  {
+   "verb": "病",
+   "count": 222
+  },
+  {
+   "verb": "索",
+   "count": 222
+  },
+  {
+   "verb": "再",
+   "count": 222
+  },
+  {
+   "verb": "鬼",
+   "count": 221
+  },
+  {
+   "verb": "养",
+   "count": 220
+  },
+  {
+   "verb": "空",
+   "count": 219
+  },
+  {
+   "verb": "席",
+   "count": 219
+  },
+  {
+   "verb": "静",
+   "count": 219
+  },
+  {
+   "verb": "定",
+   "count": 218
+  },
+  {
+   "verb": "宜",
+   "count": 218
+  },
+  {
+   "verb": "临",
+   "count": 218
+  },
+  {
+   "verb": "马",
+   "count": 217
+  },
+  {
+   "verb": "传",
+   "count": 214
+  },
+  {
+   "verb": "善",
+   "count": 214
+  },
+  {
+   "verb": "密",
+   "count": 213
+  }
+ ],
+ "binomes": [
+  {
+   "binome": "不可",
+   "count": 19093
+  },
+  {
+   "binome": "不能",
+   "count": 16033
+  },
+  {
+   "binome": "又东",
+   "count": 14587
+  },
+  {
+   "binome": "天下",
+   "count": 13557
+  },
+  {
+   "binome": "东南",
+   "count": 12495
+  },
+  {
+   "binome": "不知",
+   "count": 11860
+  },
+  {
+   "binome": "东北",
+   "count": 11503
+  },
+  {
+   "binome": "有一",
+   "count": 11246
+  },
+  {
+   "binome": "子曰",
+   "count": 11199
+  },
+  {
+   "binome": "一里",
+   "count": 10650
+  },
+  {
+   "binome": "不得",
+   "count": 10266
+  },
+  {
+   "binome": "水又",
+   "count": 10257
+  },
+  {
+   "binome": "西南",
+   "count": 9507
+  },
+  {
+   "binome": "二十",
+   "count": 9500
+  },
+  {
+   "binome": "西北",
+   "count": 9071
+  },
+  {
+   "binome": "主人",
+   "count": 8797
+  },
+  {
+   "binome": "十里",
+   "count": 8617
+  },
+  {
+   "binome": "一人",
+   "count": 8338
+  },
+  {
+   "binome": "二里",
+   "count": 7466
+  },
+  {
+   "binome": "十余",
+   "count": 6789
+  },
+  {
+   "binome": "左右",
+   "count": 6598
+  },
+  {
+   "binome": "君子",
+   "count": 6438
+  },
+  {
+   "binome": "中有",
+   "count": 6106
+  },
+  {
+   "binome": "五里",
+   "count": 6083
+  },
+  {
+   "binome": "对曰",
+   "count": 6026
+  },
+  {
+   "binome": "水出",
+   "count": 5789
+  },
+  {
+   "binome": "不敢",
+   "count": 5732
+  },
+  {
+   "binome": "半里",
+   "count": 5575
+  },
+  {
+   "binome": "如此",
+   "count": 5503
+  },
+  {
+   "binome": "孔子",
+   "count": 5385
+  },
+  {
+   "binome": "数十",
+   "count": 5332
+  },
+  {
+   "binome": "见一",
+   "count": 5278
+  },
+  {
+   "binome": "不见",
+   "count": 5226
+  },
+  {
+   "binome": "人曰",
+   "count": 5127
+  },
+  {
+   "binome": "天子",
+   "count": 5041
+  },
+  {
+   "binome": "一日",
+   "count": 4999
+  },
+  {
+   "binome": "三十",
+   "count": 4864
+  },
+  {
+   "binome": "南流",
+   "count": 4761
+  },
+  {
+   "binome": "诸侯",
+   "count": 4578
+  },
+  {
+   "binome": "又西",
+   "count": 4556
+  },
+  {
+   "binome": "答曰",
+   "count": 4506
+  },
+  {
+   "binome": "三里",
+   "count": 4328
+  },
+  {
+   "binome": "有人",
+   "count": 4262
+  },
+  {
+   "binome": "道士",
+   "count": 4227
+  },
+  {
+   "binome": "人不",
+   "count": 4184
+  },
+  {
+   "binome": "不足",
+   "count": 4144
+  },
+  {
+   "binome": "三年",
+   "count": 4112
+  },
+  {
+   "binome": "妇人",
+   "count": 4028
+  },
+  {
+   "binome": "十五",
+   "count": 4024
+  },
+  {
+   "binome": "公曰",
+   "count": 3933
+  },
+  {
+   "binome": "上有",
+   "count": 3831
+  },
+  {
+   "binome": "十二",
+   "count": 3784
+  },
+  {
+   "binome": "东径",
+   "count": 3779
+  },
+  {
+   "binome": "不复",
+   "count": 3697
+  },
+  {
+   "binome": "明日",
+   "count": 3672
+  },
+  {
+   "binome": "有大",
+   "count": 3634
+  },
+  {
+   "binome": "圣人",
+   "count": 3572
+  },
+  {
+   "binome": "北流",
+   "count": 3555
+  },
+  {
+   "binome": "桓公",
+   "count": 3543
+  },
+  {
+   "binome": "父母",
+   "count": 3538
+  },
+  {
+   "binome": "须臾",
+   "count": 3532
+  },
+  {
+   "binome": "又南",
+   "count": 3511
+  },
+  {
+   "binome": "然后",
+   "count": 3462
+  },
+  {
+   "binome": "二人",
+   "count": 3414
+  },
+  {
+   "binome": "城南",
+   "count": 3410
+  },
+  {
+   "binome": "数日",
+   "count": 3400
+  },
+  {
+   "binome": "三日",
+   "count": 3386
+  },
+  {
+   "binome": "百姓",
+   "count": 3369
+  },
+  {
+   "binome": "刺史",
+   "count": 3350
+  },
+  {
+   "binome": "问曰",
+   "count": 3271
+  },
+  {
+   "binome": "天地",
+   "count": 3216
+  },
+  {
+   "binome": "不及",
+   "count": 3191
+  },
+  {
+   "binome": "将军",
+   "count": 3178
+  },
+  {
+   "binome": "得一",
+   "count": 3176
+  },
+  {
+   "binome": "自西",
+   "count": 3136
+  },
+  {
+   "binome": "十年",
+   "count": 3110
+  },
+  {
+   "binome": "又有",
+   "count": 3107
+  },
+  {
+   "binome": "二年",
+   "count": 3098
+  },
+  {
+   "binome": "使人",
+   "count": 3093
+  },
+  {
+   "binome": "良久",
+   "count": 3047
+  },
+  {
+   "binome": "东西",
+   "count": 3045
+  },
+  {
+   "binome": "至此",
+   "count": 3027
+  },
+  {
+   "binome": "无不",
+   "count": 3015
+  },
+  {
+   "binome": "四十",
+   "count": 2958
+  },
+  {
+   "binome": "家人",
+   "count": 2929
+  },
+  {
+   "binome": "又北",
+   "count": 2922
+  },
+  {
+   "binome": "先生",
+   "count": 2896
+  },
+  {
+   "binome": "百余",
+   "count": 2886
+  },
+  {
+   "binome": "城东",
+   "count": 2846
+  },
+  {
+   "binome": "有石",
+   "count": 2828
+  },
+  {
+   "binome": "弟子",
+   "count": 2801
+  },
+  {
+   "binome": "数百",
+   "count": 2792
+  },
+  {
+   "binome": "忽有",
+   "count": 2791
+  },
+  {
+   "binome": "可得",
+   "count": 2790
+  },
+  {
+   "binome": "谓曰",
+   "count": 2761
+  },
+  {
+   "binome": "司马",
+   "count": 2752
+  },
+  {
+   "binome": "城西",
+   "count": 2747
+  },
+  {
+   "binome": "山下",
+   "count": 2730
+  },
+  {
+   "binome": "南北",
+   "count": 2727
+  },
+  {
+   "binome": "五十",
+   "count": 2718
+  },
+  {
+   "binome": "再拜",
+   "count": 2714
+  },
+  {
+   "binome": "北面",
+   "count": 2679
+  },
+  {
+   "binome": "言曰",
+   "count": 2627
+  },
+  {
+   "binome": "下有",
+   "count": 2621
+  },
+  {
+   "binome": "有二",
+   "count": 2585
+  },
+  {
+   "binome": "人有",
+   "count": 2569
+  },
+  {
+   "binome": "东向",
+   "count": 2556
+  },
+  {
+   "binome": "不如",
+   "count": 2547
+  },
+  {
+   "binome": "城北",
+   "count": 2536
+  },
+  {
+   "binome": "忽见",
+   "count": 2510
+  },
+  {
+   "binome": "兄弟",
+   "count": 2496
+  },
+  {
+   "binome": "有小",
+   "count": 2480
+  },
+  {
+   "binome": "今日",
+   "count": 2444
+  },
+  {
+   "binome": "尚书",
+   "count": 2442
+  },
+  {
+   "binome": "此人",
+   "count": 2440
+  },
+  {
+   "binome": "南下",
+   "count": 2432
+  },
+  {
+   "binome": "里余",
+   "count": 2428
+  },
+  {
+   "binome": "春秋",
+   "count": 2419
+  },
+  {
+   "binome": "水自",
+   "count": 2386
+  },
+  {
+   "binome": "女子",
+   "count": 2384
+  },
+  {
+   "binome": "门外",
+   "count": 2360
+  },
+  {
+   "binome": "州刺",
+   "count": 2345
+  },
+  {
+   "binome": "万物",
+   "count": 2344
+  },
+  {
+   "binome": "御史",
+   "count": 2333
+  },
+  {
+   "binome": "南径",
+   "count": 2328
+  },
+  {
+   "binome": "流注",
+   "count": 2301
+  },
+  {
+   "binome": "西向",
+   "count": 2282
+  },
+  {
+   "binome": "县西",
+   "count": 2276
+  },
+  {
+   "binome": "水东",
+   "count": 2271
+  },
+  {
+   "binome": "南向",
+   "count": 2243
+  },
+  {
+   "binome": "上下",
+   "count": 2240
+  },
+  {
+   "binome": "武帝",
+   "count": 2217
+  },
+  {
+   "binome": "如是",
+   "count": 2212
+  },
+  {
+   "binome": "十三",
+   "count": 2209
+  },
+  {
+   "binome": "太守",
+   "count": 2209
+  },
+  {
+   "binome": "南行",
+   "count": 2208
+  },
+  {
+   "binome": "千里",
+   "count": 2202
+  },
+  {
+   "binome": "人间",
+   "count": 2197
+  },
+  {
+   "binome": "西山",
+   "count": 2180
+  },
+  {
+   "binome": "南山",
+   "count": 2177
+  },
+  {
+   "binome": "王莽",
+   "count": 2169
+  },
+  {
+   "binome": "长安",
+   "count": 2162
+  },
+  {
+   "binome": "鬼神",
+   "count": 2161
+  },
+  {
+   "binome": "北径",
+   "count": 2157
+  },
+  {
+   "binome": "阳县",
+   "count": 2127
+  },
+  {
+   "binome": "五六",
+   "count": 2117
+  },
+  {
+   "binome": "北行",
+   "count": 2117
+  },
+  {
+   "binome": "有三",
+   "count": 2097
+  },
+  {
+   "binome": "笑曰",
+   "count": 2092
+  },
+  {
+   "binome": "又一",
+   "count": 2083
+  },
+  {
+   "binome": "北向",
+   "count": 2067
+  },
+  {
+   "binome": "不然",
+   "count": 2064
+  },
+  {
+   "binome": "县南",
+   "count": 2042
+  },
+  {
+   "binome": "县东",
+   "count": 2031
+  },
+  {
+   "binome": "玄宗",
+   "count": 2027
+  },
+  {
+   "binome": "十一",
+   "count": 2024
+  },
+  {
+   "binome": "人主",
+   "count": 2022
+  },
+  {
+   "binome": "七日",
+   "count": 2010
+  },
+  {
+   "binome": "十八",
+   "count": 2000
+  },
+  {
+   "binome": "又曰",
+   "count": 1989
+  },
+  {
+   "binome": "必有",
+   "count": 1979
+  },
+  {
+   "binome": "奈何",
+   "count": 1976
+  },
+  {
+   "binome": "王曰",
+   "count": 1972
+  },
+  {
+   "binome": "墨子",
+   "count": 1972
+  },
+  {
+   "binome": "不相",
+   "count": 1971
+  },
+  {
+   "binome": "如何",
+   "count": 1970
+  },
+  {
+   "binome": "管子",
+   "count": 1958
+  },
+  {
+   "binome": "峡中",
+   "count": 1952
+  },
+  {
+   "binome": "百里",
+   "count": 1942
+  },
+  {
+   "binome": "十人",
+   "count": 1909
+  },
+  {
+   "binome": "余里",
+   "count": 1906
+  },
+  {
+   "binome": "诗曰",
+   "count": 1904
+  },
+  {
+   "binome": "大道",
+   "count": 1896
+  },
+  {
+   "binome": "北上",
+   "count": 1888
+  },
+  {
+   "binome": "时人",
+   "count": 1887
+  },
+  {
+   "binome": "十四",
+   "count": 1873
+  },
+  {
+   "binome": "名曰",
+   "count": 1869
+  },
+  {
+   "binome": "有道",
+   "count": 1869
+  },
+  {
+   "binome": "五日",
+   "count": 1869
+  },
+  {
+   "binome": "进士",
+   "count": 1863
+  },
+  {
+   "binome": "一小",
+   "count": 1843
+  },
+  {
+   "binome": "开元",
+   "count": 1841
+  },
+  {
+   "binome": "侍郎",
+   "count": 1834
+  },
+  {
+   "binome": "十日",
+   "count": 1828
+  },
+  {
+   "binome": "山中",
+   "count": 1819
+  },
+  {
+   "binome": "大如",
+   "count": 1806
+  },
+  {
+   "binome": "元年",
+   "count": 1806
+  },
+  {
+   "binome": "县北",
+   "count": 1805
+  },
+  {
+   "binome": "水合",
+   "count": 1792
+  },
+  {
+   "binome": "老人",
+   "count": 1789
+  },
+  {
+   "binome": "相见",
+   "count": 1786
+  },
+  {
+   "binome": "六十",
+   "count": 1778
+  },
+  {
+   "binome": "不胜",
+   "count": 1762
+  },
+  {
+   "binome": "不至",
+   "count": 1756
+  },
+  {
+   "binome": "自东",
+   "count": 1753
+  },
+  {
+   "binome": "管仲",
+   "count": 1747
+  },
+  {
+   "binome": "北有",
+   "count": 1744
+  },
+  {
+   "binome": "丈余",
+   "count": 1734
+  },
+  {
+   "binome": "五年",
+   "count": 1732
+  },
+  {
+   "binome": "土人",
+   "count": 1728
+  },
+  {
+   "binome": "如初",
+   "count": 1722
+  },
+  {
+   "binome": "子不",
+   "count": 1721
+  },
+  {
+   "binome": "西阶",
+   "count": 1715
+  },
+  {
+   "binome": "叹曰",
+   "count": 1714
+  },
+  {
+   "binome": "七十",
+   "count": 1713
+  },
+  {
+   "binome": "复有",
+   "count": 1706
+  },
+  {
+   "binome": "水注",
+   "count": 1704
+  },
+  {
+   "binome": "终不",
+   "count": 1701
+  },
+  {
+   "binome": "寡人",
+   "count": 1701
+  },
+  {
+   "binome": "从事",
+   "count": 1699
+  },
+  {
+   "binome": "何不",
+   "count": 1699
+  },
+  {
+   "binome": "十六",
+   "count": 1697
+  },
+  {
+   "binome": "余人",
+   "count": 1686
+  },
+  {
+   "binome": "南有",
+   "count": 1675
+  },
+  {
+   "binome": "二百",
+   "count": 1674
+  },
+  {
+   "binome": "北山",
+   "count": 1667
+  },
+  {
+   "binome": "南入",
+   "count": 1657
+  },
+  {
+   "binome": "有水",
+   "count": 1643
+  },
+  {
+   "binome": "三百",
+   "count": 1641
+  },
+  {
+   "binome": "衣服",
+   "count": 1641
+  },
+  {
+   "binome": "无人",
+   "count": 1637
+  },
+  {
+   "binome": "数年",
+   "count": 1626
+  },
+  {
+   "binome": "子墨",
+   "count": 1622
+  },
+  {
+   "binome": "地理",
+   "count": 1619
+  },
+  {
+   "binome": "记曰",
+   "count": 1611
+  },
+  {
+   "binome": "不觉",
+   "count": 1600
+  },
+  {
+   "binome": "何如",
+   "count": 1599
+  },
+  {
+   "binome": "小儿",
+   "count": 1589
+  },
+  {
+   "binome": "有数",
+   "count": 1589
+  },
+  {
+   "binome": "青衣",
+   "count": 1589
+  },
+  {
+   "binome": "山东",
+   "count": 1586
+  },
+  {
+   "binome": "时有",
+   "count": 1583
+  },
+  {
+   "binome": "令人",
+   "count": 1575
+  },
+  {
+   "binome": "不出",
+   "count": 1561
+  },
+  {
+   "binome": "少年",
+   "count": 1559
+  },
+  {
+   "binome": "一女",
+   "count": 1558
+  },
+  {
+   "binome": "三人",
+   "count": 1556
+  },
+  {
+   "binome": "自此",
+   "count": 1551
+  },
+  {
+   "binome": "饮酒",
+   "count": 1546
+  },
+  {
+   "binome": "从此",
+   "count": 1543
+  },
+  {
+   "binome": "自是",
+   "count": 1536
+  },
+  {
+   "binome": "中书",
+   "count": 1531
+  },
+  {
+   "binome": "出门",
+   "count": 1530
+  },
+  {
+   "binome": "数里",
+   "count": 1530
+  },
+  {
+   "binome": "五百",
+   "count": 1524
+  },
+  {
+   "binome": "可谓",
+   "count": 1521
+  },
+  {
+   "binome": "西行",
+   "count": 1520
+  },
+  {
+   "binome": "先王",
+   "count": 1516
+  },
+  {
+   "binome": "年十",
+   "count": 1511
+  },
+  {
+   "binome": "风雨",
+   "count": 1510
+  },
+  {
+   "binome": "竟不",
+   "count": 1510
+  },
+  {
+   "binome": "民不",
+   "count": 1505
+  },
+  {
+   "binome": "不信",
+   "count": 1502
+  },
+  {
+   "binome": "四年",
+   "count": 1499
+  },
+  {
+   "binome": "不言",
+   "count": 1498
+  },
+  {
+   "binome": "不食",
+   "count": 1494
+  },
+  {
+   "binome": "子对",
+   "count": 1494
+  },
+  {
+   "binome": "自北",
+   "count": 1489
+  },
+  {
+   "binome": "志曰",
+   "count": 1485
+  },
+  {
+   "binome": "生曰",
+   "count": 1481
+  },
+  {
+   "binome": "坞中",
+   "count": 1481
+  },
+  {
+   "binome": "前有",
+   "count": 1479
+  },
+  {
+   "binome": "一年",
+   "count": 1477
+  },
+  {
+   "binome": "十七",
+   "count": 1475
+  },
+  {
+   "binome": "数人",
+   "count": 1475
+  },
+  {
+   "binome": "水中",
+   "count": 1474
+  },
+  {
+   "binome": "不用",
+   "count": 1472
+  },
+  {
+   "binome": "又问",
+   "count": 1471
+  },
+  {
+   "binome": "东流",
+   "count": 1471
+  },
+  {
+   "binome": "小人",
+   "count": 1467
+  },
+  {
+   "binome": "宰相",
+   "count": 1467
+  },
+  {
+   "binome": "元中",
+   "count": 1466
+  },
+  {
+   "binome": "日月",
+   "count": 1463
+  },
+  {
+   "binome": "数千",
+   "count": 1453
+  },
+  {
+   "binome": "有不",
+   "count": 1449
+  },
+  {
+   "binome": "人谓",
+   "count": 1442
+  },
+  {
+   "binome": "太子",
+   "count": 1437
+  },
+  {
+   "binome": "入山",
+   "count": 1436
+  },
+  {
+   "binome": "神仙",
+   "count": 1434
+  },
+  {
+   "binome": "言讫",
+   "count": 1432
+  },
+  {
+   "binome": "东山",
+   "count": 1425
+  },
+  {
+   "binome": "答拜",
+   "count": 1409
+  },
+  {
+   "binome": "不行",
+   "count": 1407
+  },
+  {
+   "binome": "由是",
+   "count": 1405
+  },
+  {
+   "binome": "至是",
+   "count": 1396
+  },
+  {
+   "binome": "郎君",
+   "count": 1395
+  },
+  {
+   "binome": "北下",
+   "count": 1392
+  },
+  {
+   "binome": "八十",
+   "count": 1387
+  },
+  {
+   "binome": "山南",
+   "count": 1385
+  },
+  {
+   "binome": "有余",
+   "count": 1377
+  },
+  {
+   "binome": "不过",
+   "count": 1366
+  },
+  {
+   "binome": "阴阳",
+   "count": 1366
+  },
+  {
+   "binome": "可不",
+   "count": 1365
+  },
+  {
+   "binome": "复见",
+   "count": 1358
+  },
+  {
+   "binome": "至一",
+   "count": 1357
+  },
+  {
+   "binome": "日不",
+   "count": 1356
+  },
+  {
+   "binome": "流径",
+   "count": 1346
+  },
+  {
+   "binome": "诗云",
+   "count": 1345
+  },
+  {
+   "binome": "判官",
+   "count": 1343
+  },
+  {
+   "binome": "节度",
+   "count": 1337
+  },
+  {
+   "binome": "饮食",
+   "count": 1335
+  },
+  {
+   "binome": "北入",
+   "count": 1335
+  },
+  {
+   "binome": "不同",
+   "count": 1329
+  },
+  {
+   "binome": "北来",
+   "count": 1329
+  },
+  {
+   "binome": "四五",
+   "count": 1325
+  },
+  {
+   "binome": "出入",
+   "count": 1322
+  },
+  {
+   "binome": "丞相",
+   "count": 1319
+  },
+  {
+   "binome": "空中",
+   "count": 1319
+  },
+  {
+   "binome": "必不",
+   "count": 1318
+  },
+  {
+   "binome": "百人",
+   "count": 1317
+  },
+  {
+   "binome": "三尺",
+   "count": 1313
+  },
+  {
+   "binome": "一石",
+   "count": 1313
+  },
+  {
+   "binome": "至今",
+   "count": 1309
+  },
+  {
+   "binome": "见有",
+   "count": 1307
+  },
+  {
+   "binome": "六七",
+   "count": 1307
+  },
+  {
+   "binome": "理志",
+   "count": 1307
+  },
+  {
+   "binome": "后有",
+   "count": 1302
+  },
+  {
+   "binome": "十步",
+   "count": 1300
+  },
+  {
+   "binome": "石山",
+   "count": 1300
+  },
+  {
+   "binome": "公子",
+   "count": 1300
+  },
+  {
+   "binome": "一大",
+   "count": 1300
+  },
+  {
+   "binome": "当时",
+   "count": 1299
+  },
+  {
+   "binome": "不已",
+   "count": 1299
+  },
+  {
+   "binome": "县令",
+   "count": 1297
+  },
+  {
+   "binome": "三四",
+   "count": 1296
+  },
+  {
+   "binome": "在此",
+   "count": 1293
+  },
+  {
+   "binome": "一曰",
+   "count": 1291
+  },
+  {
+   "binome": "金刚",
+   "count": 1290
+  },
+  {
+   "binome": "有此",
+   "count": 1289
+  },
+  {
+   "binome": "是日",
+   "count": 1289
+  },
+  {
+   "binome": "群臣",
+   "count": 1288
+  },
+  {
+   "binome": "不在",
+   "count": 1288
+  },
+  {
+   "binome": "子孙",
+   "count": 1286
+  },
+  {
+   "binome": "大溪",
+   "count": 1286
+  },
+  {
+   "binome": "五色",
+   "count": 1283
+  },
+  {
+   "binome": "西上",
+   "count": 1279
+  },
+  {
+   "binome": "东入",
+   "count": 1279
+  },
+  {
+   "binome": "三月",
+   "count": 1278
+  },
+  {
+   "binome": "四里",
+   "count": 1276
+  },
+  {
+   "binome": "逾岭",
+   "count": 1266
+  },
+  {
+   "binome": "富贵",
+   "count": 1265
+  },
+  {
+   "binome": "小水",
+   "count": 1265
+  },
+  {
+   "binome": "一时",
+   "count": 1264
+  },
+  {
+   "binome": "有村",
+   "count": 1264
+  },
+  {
+   "binome": "水上",
+   "count": 1263
+  },
+  {
+   "binome": "人云",
+   "count": 1263
+  },
+  {
+   "binome": "又二",
+   "count": 1262
+  },
+  {
+   "binome": "水南",
+   "count": 1262
+  },
+  {
+   "binome": "不甚",
+   "count": 1260
+  },
+  {
+   "binome": "人无",
+   "count": 1258
+  },
+  {
+   "binome": "虽有",
+   "count": 1256
+  },
+  {
+   "binome": "明年",
+   "count": 1253
+  },
+  {
+   "binome": "自然",
+   "count": 1250
+  },
+  {
+   "binome": "有神",
+   "count": 1246
+  },
+  {
+   "binome": "当有",
+   "count": 1245
+  },
+  {
+   "binome": "何人",
+   "count": 1245
+  },
+  {
+   "binome": "姓名",
+   "count": 1244
+  },
+  {
+   "binome": "余年",
+   "count": 1243
+  },
+  {
+   "binome": "不识",
+   "count": 1243
+  },
+  {
+   "binome": "无有",
+   "count": 1239
+  },
+  {
+   "binome": "山西",
+   "count": 1235
+  },
+  {
+   "binome": "县有",
+   "count": 1235
+  },
+  {
+   "binome": "西面",
+   "count": 1233
+  },
+  {
+   "binome": "南来",
+   "count": 1232
+  },
+  {
+   "binome": "西下",
+   "count": 1231
+  },
+  {
+   "binome": "二子",
+   "count": 1230
+  },
+  {
+   "binome": "自南",
+   "count": 1230
+  },
+  {
+   "binome": "水西",
+   "count": 1230
+  },
+  {
+   "binome": "侯国",
+   "count": 1229
+  },
+  {
+   "binome": "是何",
+   "count": 1228
+  },
+  {
+   "binome": "山北",
+   "count": 1227
+  },
+  {
+   "binome": "静闻",
+   "count": 1222
+  },
+  {
+   "binome": "东下",
+   "count": 1219
+  },
+  {
+   "binome": "有司",
+   "count": 1219
+  },
+  {
+   "binome": "月余",
+   "count": 1217
+  },
+  {
+   "binome": "平生",
+   "count": 1212
+  },
+  {
+   "binome": "童子",
+   "count": 1212
+  },
+  {
+   "binome": "百步",
+   "count": 1208
+  },
+  {
+   "binome": "不从",
+   "count": 1207
+  },
+  {
+   "binome": "由此",
+   "count": 1206
+  },
+  {
+   "binome": "参军",
+   "count": 1204
+  },
+  {
+   "binome": "六年",
+   "count": 1202
+  },
+  {
+   "binome": "天宝",
+   "count": 1201
+  },
+  {
+   "binome": "前后",
+   "count": 1200
+  },
+  {
+   "binome": "先是",
+   "count": 1200
+  },
+  {
+   "binome": "大笑",
+   "count": 1198
+  },
+  {
+   "binome": "然不",
+   "count": 1197
+  },
+  {
+   "binome": "陛下",
+   "count": 1194
+  },
+  {
+   "binome": "一物",
+   "count": 1192
+  },
+  {
+   "binome": "国家",
+   "count": 1191
+  },
+  {
+   "binome": "忽闻",
+   "count": 1178
+  },
+  {
+   "binome": "汉武",
+   "count": 1177
+  },
+  {
+   "binome": "此山",
+   "count": 1176
+  },
+  {
+   "binome": "元和",
+   "count": 1176
+  },
+  {
+   "binome": "江南",
+   "count": 1170
+  },
+  {
+   "binome": "江水",
+   "count": 1170
+  },
+  {
+   "binome": "往来",
+   "count": 1167
+  },
+  {
+   "binome": "君不",
+   "count": 1165
+  },
+  {
+   "binome": "人问",
+   "count": 1164
+  },
+  {
+   "binome": "第一",
+   "count": 1162
+  },
+  {
+   "binome": "语曰",
+   "count": 1160
+  },
+  {
+   "binome": "东面",
+   "count": 1160
+  },
+  {
+   "binome": "怒曰",
+   "count": 1159
+  },
+  {
+   "binome": "父子",
+   "count": 1158
+  },
+  {
+   "binome": "下山",
+   "count": 1154
+  },
+  {
+   "binome": "有异",
+   "count": 1153
+  },
+  {
+   "binome": "二日",
+   "count": 1153
+  },
+  {
+   "binome": "此是",
+   "count": 1150
+  },
+  {
+   "binome": "谷水",
+   "count": 1150
+  },
+  {
+   "binome": "南面",
+   "count": 1147
+  },
+  {
+   "binome": "京师",
+   "count": 1144
+  },
+  {
+   "binome": "石峰",
+   "count": 1141
+  },
+  {
+   "binome": "人家",
+   "count": 1137
+  },
+  {
+   "binome": "东上",
+   "count": 1137
+  },
+  {
+   "binome": "尺余",
+   "count": 1135
+  },
+  {
+   "binome": "王子",
+   "count": 1133
+  },
+  {
+   "binome": "阶上",
+   "count": 1133
+  },
+  {
+   "binome": "东行",
+   "count": 1131
+  },
+  {
+   "binome": "人臣",
+   "count": 1130
+  },
+  {
+   "binome": "不听",
+   "count": 1130
+  },
+  {
+   "binome": "大怒",
+   "count": 1128
+  },
+  {
+   "binome": "不欲",
+   "count": 1125
+  },
+  {
+   "binome": "西有",
+   "count": 1123
+  },
+  {
+   "binome": "不止",
+   "count": 1121
+  },
+  {
+   "binome": "东有",
+   "count": 1118
+  },
+  {
+   "binome": "河水",
+   "count": 1117
+  },
+  {
+   "binome": "草木",
+   "count": 1110
+  },
+  {
+   "binome": "东方",
+   "count": 1109
+  },
+  {
+   "binome": "溪水",
+   "count": 1107
+  },
+  {
+   "binome": "有五",
+   "count": 1106
+  },
+  {
+   "binome": "一老",
+   "count": 1104
+  },
+  {
+   "binome": "南门",
+   "count": 1100
+  },
+  {
+   "binome": "不成",
+   "count": 1099
+  },
+  {
+   "binome": "下不",
+   "count": 1099
+  },
+  {
+   "binome": "洛阳",
+   "count": 1099
+  },
+  {
+   "binome": "长史",
+   "count": 1096
+  },
+  {
+   "binome": "何谓",
+   "count": 1095
+  },
+  {
+   "binome": "人言",
+   "count": 1095
+  },
+  {
+   "binome": "二月",
+   "count": 1095
+  },
+  {
+   "binome": "数丈",
+   "count": 1095
+  },
+  {
+   "binome": "不肯",
+   "count": 1092
+  },
+  {
+   "binome": "世谓",
+   "count": 1091
+  },
+  {
+   "binome": "十万",
+   "count": 1089
+  },
+  {
+   "binome": "一水",
+   "count": 1088
+  },
+  {
+   "binome": "贵人",
+   "count": 1087
+  },
+  {
+   "binome": "不自",
+   "count": 1086
+  },
+  {
+   "binome": "君臣",
+   "count": 1085
+  },
+  {
+   "binome": "入门",
+   "count": 1083
+  },
+  {
+   "binome": "府君",
+   "count": 1083
+  },
+  {
+   "binome": "河南",
+   "count": 1082
+  },
+  {
+   "binome": "知何",
+   "count": 1082
+  },
+  {
+   "binome": "下一",
+   "count": 1082
+  },
+  {
+   "binome": "顾仆",
+   "count": 1082
+  },
+  {
+   "binome": "十九",
+   "count": 1081
+  },
+  {
+   "binome": "妻子",
+   "count": 1080
+  },
+  {
+   "binome": "在西",
+   "count": 1075
+  },
+  {
+   "binome": "后数",
+   "count": 1067
+  },
+  {
+   "binome": "有声",
+   "count": 1064
+  },
+  {
+   "binome": "大山",
+   "count": 1063
+  },
+  {
+   "binome": "洞门",
+   "count": 1063
+  },
+  {
+   "binome": "内有",
+   "count": 1059
+  },
+  {
+   "binome": "员外",
+   "count": 1059
+  },
+  {
+   "binome": "李公",
+   "count": 1055
+  },
+  {
+   "binome": "一旦",
+   "count": 1054
+  },
+  {
+   "binome": "西门",
+   "count": 1054
+  },
+  {
+   "binome": "事不",
+   "count": 1053
+  },
+  {
+   "binome": "社稷",
+   "count": 1052
+  },
+  {
+   "binome": "众人",
+   "count": 1051
+  },
+  {
+   "binome": "他日",
+   "count": 1048
+  },
+  {
+   "binome": "王公",
+   "count": 1047
+  },
+  {
+   "binome": "里有",
+   "count": 1045
+  },
+  {
+   "binome": "书生",
+   "count": 1043
+  },
+  {
+   "binome": "人来",
+   "count": 1042
+  },
+  {
+   "binome": "子贡",
+   "count": 1042
+  },
+  {
+   "binome": "不死",
+   "count": 1039
+  },
+  {
+   "binome": "宾客",
+   "count": 1038
+  },
+  {
+   "binome": "因问",
+   "count": 1036
+  },
+  {
+   "binome": "君曰",
+   "count": 1035
+  },
+  {
+   "binome": "四人",
+   "count": 1034
+  },
+  {
+   "binome": "山上",
+   "count": 1032
+  },
+  {
+   "binome": "溪自",
+   "count": 1032
+  },
+  {
+   "binome": "又不",
+   "count": 1031
+  },
+  {
+   "binome": "俗谓",
+   "count": 1031
+  },
+  {
+   "binome": "四时",
+   "count": 1029
+  },
+  {
+   "binome": "武王",
+   "count": 1027
+  },
+  {
+   "binome": "流入",
+   "count": 1027
+  },
+  {
+   "binome": "秀才",
+   "count": 1026
+  },
+  {
+   "binome": "中出",
+   "count": 1025
+  },
+  {
+   "binome": "南上",
+   "count": 1025
+  },
+  {
+   "binome": "公主",
+   "count": 1024
+  },
+  {
+   "binome": "水从",
+   "count": 1022
+  },
+  {
+   "binome": "千人",
+   "count": 1021
+  },
+  {
+   "binome": "文王",
+   "count": 1020
+  },
+  {
+   "binome": "里半",
+   "count": 1020
+  },
+  {
+   "binome": "仁义",
+   "count": 1018
+  },
+  {
+   "binome": "圣王",
+   "count": 1017
+  },
+  {
+   "binome": "是谓",
+   "count": 1016
+  },
+  {
+   "binome": "僧曰",
+   "count": 1016
+  },
+  {
+   "binome": "人见",
+   "count": 1013
+  },
+  {
+   "binome": "七年",
+   "count": 1013
+  }
+ ],
+ "particle_rate": {
+  "之": 0.027382794411303868,
+  "其": 0.012120147711192254,
+  "而": 0.013843885700028542,
+  "以": 0.010448206945139498,
+  "於": 0.00010485919462504646,
+  "于": 0.008661001549030153,
+  "也": 0.010659535015008834,
+  "矣": 0.002744275501437071,
+  "焉": 0.0015807063680977399,
+  "乎": 0.0011837476296734275,
+  "者": 0.009100501846677347,
+  "所": 0.005154427297193896,
+  "则": 0.004291580996685495,
+  "乃": 0.00350076790388827
+ },
+ "fw_rate": 0.14875966922213046,
+ "clause_len_mean": 5.096008777004677,
+ "clause_len_p50": 5
+}

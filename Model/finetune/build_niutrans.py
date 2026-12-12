@@ -61,6 +61,19 @@ def from_tab_file(path):
     return B, A
 
 
+def from_source_target(src_path, tgt_path):
+    """NiuTrans layout: source.txt is classical, target.txt is the modern translation,
+    aligned line-for-line. Auto-orients via the scorer as a safety net."""
+    cls = [l.strip() for l in _read_lines(src_path)]
+    mod = [l.strip() for l in _read_lines(tgt_path)]
+    n = min(len(cls), len(mod))
+    pairs = [(cls[i], mod[i]) for i in range(n) if cls[i] and mod[i]]
+    if not pairs:
+        return None
+    A, B = [p[0] for p in pairs], [p[1] for p in pairs]
+    return (A, B) if a_is_classical(A, B) else (B, A)
+
+
 def from_dir_pair(files):
     """A directory with exactly two text files (one classical, one modern)."""
     a, b = _read_lines(files[0]), _read_lines(files[1])
@@ -85,6 +98,22 @@ def main():
     written = 0
     seen_files = set()
     with open(args.out, "w", encoding="utf-8") as out:
+        # pass 0: NiuTrans layout — leaf dirs with source.txt (classical) + target.txt (modern)
+        for root, _, files in os.walk(args.repo):
+            if "source.txt" in files and "target.txt" in files:
+                sp, tp = os.path.join(root, "source.txt"), os.path.join(root, "target.txt")
+                res = from_source_target(sp, tp)
+                if not res:
+                    continue
+                seen_files.update({sp, tp, os.path.join(root, "bitext.txt")})
+                reg = infer_register(root)
+                cls, mod = res
+                for c, m in zip(cls, mod):
+                    out.write(json.dumps({"modern": m, "classical": c,
+                                          "register": reg}, ensure_ascii=False) + "\n")
+                    written += 1
+                    if args.max and written >= args.max:
+                        print(f"hit --max {args.max}"); print(f"wrote {written} → {args.out}"); return
         # pass 1: tab-separated files
         for root, _, files in os.walk(args.repo):
             for fn in files:

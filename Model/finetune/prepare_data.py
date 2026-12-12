@@ -26,6 +26,7 @@ import argparse
 import json
 import os
 import random
+import re
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
@@ -43,6 +44,17 @@ REGISTER_MAP = {
     "唐": "唐宋古文", "宋": "唐宋古文", "八大家": "唐宋古文", "资治通鉴": "唐宋古文",
     "聊斋": "明清", "红楼": "明清", "明": "明清", "清": "明清", "儒林": "明清",
 }
+
+
+# Unambiguous modern-vernacular markers — these never occur in genuine 文言文, so their
+# presence on the CLASSICAL side signals misalignment/contamination. Deliberately EXCLUDES
+# classical-valid tokens (可以/过/着/被/而/以) that the rules-based S-scorer false-positives on.
+# This is the correct filter for REAL parallel corpora; the full S gate is for SYNTHETIC text.
+UNAMBIGUOUS_VERNACULAR = re.compile("|".join(re.escape(t) for t in [
+    "的", "了", "吗", "呢", "吧", "什么", "怎么", "这个", "那个", "这样", "那样",
+    "们", "已经", "因为", "所以", "但是", "东西", "时候", "觉得", "现在",
+    "我们", "他们", "你们",
+]))
 
 
 def infer_register(path: str) -> str | None:
@@ -64,9 +76,17 @@ def instr_forward(modern: str, register: str | None) -> str:
     return f"将下列现代汉语翻译成文言文{style}，须合乎古文语法，用词典雅、简练。"
 
 
+def instr_back(modern: str) -> str:
+    # bidirectional: 文言文 → the SAME modern language the pair uses (ZH or EN), so an
+    # English-paired row is not mislabeled with the Chinese "翻译成现代汉语" instruction.
+    if is_english(modern):
+        return "Translate the following Classical Chinese (文言文) into natural English."
+    return BACK_INSTR
+
+
 def alpaca(modern: str, classical: str, register: str | None, back: bool = False) -> dict:
     if back:
-        return {"instruction": BACK_INSTR, "input": classical, "output": modern}
+        return {"instruction": instr_back(modern), "input": classical, "output": modern}
     return {"instruction": instr_forward(modern, register), "input": modern, "output": classical}
 
 
@@ -106,6 +126,10 @@ def main():
     ap.add_argument("--default-register", default=None,
                     help="register tag for pairs with no per-record/era tag (e.g. 唐宋古文)")
     ap.add_argument("--min-s", type=float, default=0.55)
+    ap.add_argument("--gate", choices=["veto", "full"], default="veto",
+                    help="veto = drop only unambiguous-vernacular lines (correct for REAL "
+                         "parallel corpora; keeps ~99%%); full = scorer S>=min-s (for "
+                         "SYNTHETIC/generated classical). Default veto.")
     ap.add_argument("--bidirectional", action="store_true")
     ap.add_argument("--val-frac", type=float, default=0.02)
     ap.add_argument("--max", type=int, default=0)
@@ -128,7 +152,11 @@ def main():
 
     kept, dropped = [], 0
     for m, c, reg in uniq:
-        if structural_authenticity(c)["score"] >= args.min_s:
+        if args.gate == "veto":
+            ok = not UNAMBIGUOUS_VERNACULAR.search(c)          # real-corpus filter
+        else:
+            ok = structural_authenticity(c)["score"] >= args.min_s   # generation-quality gate
+        if ok:
             kept.append((m, c, reg))
         else:
             dropped += 1
@@ -162,7 +190,7 @@ def main():
     tags = {}
     for _, _, reg in kept:
         tags[reg or "(untagged)"] = tags.get(reg or "(untagged)", 0) + 1
-    print(f"input: {len(triples)} | dropped S<{args.min_s}: {dropped} | kept: {len(kept)} "
+    print(f"input: {len(triples)} | gate={args.gate} dropped: {dropped} | kept: {len(kept)} "
           f"| records: {len(records)} | registers: {tags}")
     print(f"wrote {args.out}/train.jsonl ({len(train)}), val.jsonl ({len(val)}), dataset_info.json")
 

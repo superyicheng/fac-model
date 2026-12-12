@@ -30,7 +30,9 @@ import re
 from dataclasses import dataclass, field
 from typing import Protocol
 
-from scorer import evaluate, extract_protected_terms, Verdict, S_THRESHOLD
+from evaluator import evaluate, Verdict          # 3-layer verdict (A meaning · S grammar · G tag)
+from adequacy import adequacy_score, adequacy_feedback   # triangulated meaning-error detection
+from scorer import extract_protected_terms, S_THRESHOLD
 
 
 # --------------------------------------------------------------------- client
@@ -45,14 +47,32 @@ class LLMClient(Protocol):
 # The generation prompt (the real deliverable for a production client).
 PROMPT_TEMPLATE = """\
 You translate modern text into authentic Classical Chinese (文言文). Rules:
+0. WRITE LIKE THE CANON. The target is not a score — it is 论语/庄子/史记/左传 themselves.
+   Measured on those texts, genuine 文言 hits:
+       length ≈ 0.55× the modern source (never above 0.88×)  ← COMPRESS. This is 文言's whole value.
+       虚词 (之/而/以/者/也/乎/于…) ≈ 25% of characters       ← the canon's OWN rate. Do NOT minimize
+       之 ≈ 7% of characters                                  them: function words in real 文言 do
+                                                               real structural work.
+   MATCH those rates — do not exceed them and do not undershoot them. Being terser than 论语 in
+   function words is as wrong as padding: it is a different language, not a better one.
+   Compress by the means the classics use: monosyllabic verbs (削 not 削弱, 附 not 依附), elision of
+   subjects/objects recoverable from context, dropped copulas and quantifiers, parallel clauses.
+   Do NOT pad with elaboration the source never stated. Merely sprinkling 之乎者也 over modern
+   syntax while staying long is COSTUME — it will be rejected for failing to compress.
+   (Terseness is never penalized; the only limit is that the meaning must stay recoverable.)
 1. Output ONLY 文言文 — classical grammar and diction. No modern Mandarin function
    words or syntax (的/了/吗/把/被/是…的/这个…), no vernacular compounds (海量→浩繁,
    数据→数, 突然→忽).
 2. PRESERVE protected terms VERBATIM — do NOT invent a classical word for them and
    do NOT drop them. These have no classical equivalent:
 {glossary_block}
-   Keep English professional terms in English (e.g. "oxide"); keep named entities
-   and numbers as given (or standard 音译/干支 for dates).
+   Keep English professional terms in English (e.g. "oxide") and identifiers/units VERBATIM
+   (GPT-4, mol/L, x^2, H2O). Keep multi-character technical terms COMPLETE — write 芯片 (not 芯),
+   算法 (not 算), 疫苗 (not 苗); do not abbreviate them into a single character.
+   KEEP NUMBERS AND DATES IN THEIR ORIGINAL FORM — Arabic digits are fine and preferred
+   (2024年, 1.7万亿, 125.25 GeV, 89.6%); treat them as loanword notation, exactly like GPT-4 or CH₄.
+   You MAY use Chinese numerals only for small round numbers where it reads naturally (三者, 百姓).
+   NEVER convert a date to 干支, and never round, drop, or change any value.
 3. Prefer terse monosyllabic diction, classical particles (之其而以也矣焉乎哉),
    judgment (…者，…也) and negation (未/弗/莫/非) frames, and parallelism where apt.
 4. Faithful meaning first: a back-translation must recover the source.
@@ -63,13 +83,31 @@ Source ({src_lang}):
 文言文:"""
 
 
+# Few-shot anchors: hand-written at GENUINE 文言 density (虚词 0.100, 之 0.000, CR ~0.57).
+# Without these the API teacher drifts to 虚词 0.182 / 之 0.067 — i.e. bloat. They show, rather
+# than describe, what "every character earns its place" means.
+EXEMPLARS = [
+    ("人工智能能够从海量数据中自动发现规律，并据此作出预测。", "人工智能自浩数察律，因以测事。"),
+    ("水在标准大气压下加热到一百摄氏度便会沸腾。", "水于常压，炙至百摄氏度则沸。"),
+    ("长期缺乏睡眠会削弱人的记忆力与判断力。", "久寡寐则损记与断。"),
+    ("法律面前人人平等，任何人都不得凌驾于法律之上。", "法前人人皆等，虽贵莫得凌法。"),
+    ("深夜的城市渐渐安静下来，只剩下路灯静静地亮着。", "夜阑，城渐寂，唯道灯默明。"),
+]
+
+
 def render_prompt(source: str, glossary: dict[str, str], feedback: list[str],
-                  src_lang: str = "modern Chinese") -> str:
+                  src_lang: str = "modern Chinese", exemplars=EXEMPLARS) -> str:
     gb = "\n".join(f"     - {k} → keep as: {v}" for k, v in glossary.items()) or "     (none)"
     fbb = ("\nFix these problems from your previous attempt:\n"
            + "\n".join(f"     - {f}" for f in feedback) + "\n") if feedback else ""
+    ex = ""
+    if exemplars:
+        ex = ("\nExamples at the CORRECT density (note: no 之/者/也 padding, monosyllabic verbs, "
+              "every character earns its place):\n"
+              + "\n".join(f"     {s}\n       → {w}" for s, w in exemplars) + "\n")
     return PROMPT_TEMPLATE.format(glossary_block=gb, feedback_block=fbb,
-                                  src_lang=src_lang, source=source)
+                                  src_lang=src_lang, source=source).replace(
+        "\nSource (", ex + "\nSource (")
 
 
 # --------------------------------------------------------------------- results
@@ -89,21 +127,44 @@ class UnitResult:
 
 def generate_unit(source: str, client: LLMClient,
                   glossary: dict[str, str] | None = None,
-                  max_attempts: int = 4) -> UnitResult:
+                  max_attempts: int = 4,
+                  recover=None, arbiter=None) -> UnitResult:
+    """The full gate stack, in order, each a HARD gate that triggers regeneration on failure:
+       A/S/G/density (evaluator) → recoverability (meaning survives a blind reader) → arbiter (reads
+       as genuine 文言 to a canon-only model).
+    `recover` = (reader_fn, judge_fn) from recoverability.make_checker(<OPPOSITE family to the teacher>).
+    `arbiter` = a CALIBRATED wenyan_quality.arbiter.Arbiter (the frozen canon-only model)."""
     glossary = glossary or {}
     feedback: list[str] = []
     history: list[Verdict] = []
     v = None
     for attempt in range(1, max_attempts + 1):
         wy = client.translate(source, glossary, feedback)
-        adequacy = client.sem_sim(source, client.backtranslate(wy))
-        nat = client.naturalness(wy)
-        v = evaluate(source, wy, glossary, adequacy=adequacy,
-                     naturalness=nat, ner=client.ner)
+        # A2 adequacy: embedding of source vs a blind back-translation IN THE SOURCE'S LANGUAGE
+        # (English source → back-translate to English, so the comparison is same-language, not a
+        # weak cross-lingual sim). number/negation/content are secondary flags.
+        _en = not any("一" <= c <= "鿿" for c in source)      # English source = no CJK
+        bt = client.backtranslate(wy, "English" if _en else "modern Chinese")
+        adeq, adeq_details = adequacy_score(source, bt, client.sem_sim)
+        v = evaluate(source, wy, glossary, adequacy=adeq)   # target era ⇒ rules.DEFAULT_TARGET
         history.append(v)
         if v.accept:
-            return UnitResult(source, wy, attempt, v.G["tag"], v, history)
-        feedback = v.feedback
+            fb = []                                             # run the remaining hard gates in order
+            if recover is not None:                             # "reveal the unsaid" — meaning recoverable?
+                from recoverability import check as _rcheck
+                rv = _rcheck(source, wy, *recover)
+                if not rv.recoverable:
+                    fb = rv.feedback()
+            if not fb and arbiter is not None:                  # realness — does the canon-only model buy it?
+                if not arbiter.passes(source, wy, glossary):
+                    fb = ["Reads as un-canonical 文言 to a model trained only on the classics "
+                          "(arbiter gate). Rewrite closer to genuine classical diction and "
+                          "constructions; avoid subtly modern phrasing or invented content."]
+            if not fb:
+                return UnitResult(source, wy, attempt, v.G["tag"], v, history)  # cleared ALL gates
+            feedback = fb
+            continue
+        feedback = v.feedback + adequacy_feedback(adeq_details)
     return UnitResult(source, None, max_attempts, None, v, history)   # quarantined
 
 
@@ -113,10 +174,11 @@ _SPLIT = re.compile(r"(?<=[。！？!?])|\n+")
 def process_source(text: str, client: LLMClient,
                    glossary: dict[str, str] | None = None,
                    src_lang: str = "modern Chinese",
-                   max_attempts: int = 4) -> dict:
+                   max_attempts: int = 4,
+                   recover=None, arbiter=None) -> dict:
     """Turn a whole modern document into a vetted 文言文 corpus."""
     units = [u.strip() for u in _SPLIT.split(text) if u and u.strip()]
-    results = [generate_unit(u, client, glossary, max_attempts) for u in units]
+    results = [generate_unit(u, client, glossary, max_attempts, recover, arbiter) for u in units]
     corpus = [r for r in results if not r.quarantined]
     quarantine = [r for r in results if r.quarantined]
     return {
@@ -196,7 +258,7 @@ def _demo():
             if not v.accept:
                 print(f"            A.passed={v.A['passed']} "
                       f"missing={v.A['term_fidelity']['missing']} "
-                      f"adequacy={v.A['adequacy']} S={v.S['score']} veto={v.S['hard_veto']}")
+                      f"adequacy={v.A['adequacy']} S.pass={v.S['passed']} S={v.S['score']}")
                 print(f"            → feedback: {' | '.join(v.feedback)}")
         if r.accepted:
             print(f"  ==> ACCEPTED after {r.attempts} attempt(s), G-tag=[{r.tag}]: {r.accepted}")

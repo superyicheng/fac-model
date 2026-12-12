@@ -64,6 +64,11 @@ def main():
     ap.add_argument("--glossary", help="JSON file: {source_term: preserved_rendering}")
     ap.add_argument("--source-lang", default="modern Chinese")
     ap.add_argument("--max-attempts", type=int, default=4)
+    ap.add_argument("--recover", metavar="PROVIDER", default=None,
+                    help="run the RECOVERABILITY gate inside the loop, audited by this provider. "
+                         "MUST be a different model family than --provider (self-preference bias): "
+                         "e.g. --provider anthropic --recover qwen. This closes the density↔meaning "
+                         "frontier: compress hard, and regenerate whenever meaning stops being recoverable.")
     src = ap.add_mutually_exclusive_group()
     src.add_argument("--input", help="path to a modern-language text file")
     src.add_argument("--text", help="inline source text")
@@ -99,8 +104,19 @@ def main():
             print("Provide --input or --text for a real provider.", file=sys.stderr)
             return 2
 
+    recover = None
+    if args.recover:
+        if args.recover == args.provider:
+            print("!! --recover must be a DIFFERENT model family than --provider "
+                  "(a model cannot audit its own output).", file=sys.stderr)
+            return 2
+        from recoverability import make_checker
+        recover = make_checker(args.recover)
+        print(f"recoverability gate ON (audited by {args.recover})")
+
     result = process_source(text, client, glossary,
-                            src_lang=args.source_lang, max_attempts=args.max_attempts)
+                            src_lang=args.source_lang, max_attempts=args.max_attempts,
+                            recover=recover)
 
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, "corpus.jsonl"), "w", encoding="utf-8") as f:

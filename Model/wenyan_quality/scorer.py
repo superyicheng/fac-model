@@ -64,12 +64,14 @@ CLASSICAL_POS = set(
 # sentence-final classical particles (measured at clause ends)
 FINAL_PARTICLES = set("也矣焉耳乎哉邪耶歟欤爾尔")
 
+# NB: false-friends 可以/过/過/着/著/所以 are classical-valid and were REMOVED (they caused the
+# 山海经 "不可以上" S=0 false-veto). Authoritative authenticity now lives in rules.py.
 VERNACULAR_MARKERS = {
-    "的": 1.0, "了": 1.0, "着": 0.9, "著": 0.6, "过": 0.7, "過": 0.5,
+    "的": 1.0, "了": 1.0,
     "吗": 1.0, "呢": 0.9, "吧": 1.0, "把": 0.7, "们": 1.0, "們": 1.0,
     "什么": 1.0, "什麼": 1.0, "怎么": 1.0, "怎麼": 1.0, "这个": 1.0, "這個": 1.0,
     "那个": 1.0, "那個": 1.0, "已经": 1.0, "已經": 1.0, "因为": 1.0, "因為": 1.0,
-    "所以": 0.6, "但是": 0.9, "可以": 0.7, "没有": 0.9, "沒有": 0.9, "这样": 0.9,
+    "但是": 0.9, "没有": 0.9, "沒有": 0.9, "这样": 0.9,
     "這樣": 0.9, "东西": 0.8, "東西": 0.8, "时候": 0.9, "時候": 0.9, "知道": 0.7,
     "觉得": 0.9, "覺得": 0.9, "现在": 0.8, "現在": 0.8, "我们": 0.9, "我們": 0.9,
     "他们": 0.9, "他們": 0.9, "你们": 0.9, "你們": 0.9,
@@ -218,7 +220,10 @@ def extract_protected_terms(source: str, glossary: dict[str, str] | None = None,
     terms: set[str] = set()
     terms |= {k for k in glossary if k in source}
     terms |= {t for t in NO_CLASSICAL_EQUIVALENT if t in source}
-    terms |= {m.group(0) for m in re.finditer(r"\d[\d,.]*", source)}
+    # NUMBERS ARE NOT PROTECTED TERMS — classical 文言 correctly renders them as Chinese numerals
+    # (10万亿→十万亿). Requiring the Arabic digits verbatim rejected 29/30 good outputs; value-
+    # preservation is checked by adequacy.number instead. Technical IDENTIFIERS keep their LETTER
+    # part via the Latin rule below (GPT-4 → protects "GPT"; H2O → "H"/"O" are len<2, rely on adequacy).
     if ner:
         terms |= set(ner(source))
     non_space = len(re.findall(r"\S", source)) or 1
@@ -244,7 +249,11 @@ def term_fidelity(source: str, translation: str,
             "passed": len(missing) == 0}
 
 
-ADEQUACY_FLOOR = 0.75
+# Lenient screen, NOT the real meaning gate. The multilingual MiniLM embedding is only weakly
+# discriminative on complex/technical Chinese paraphrases (faithful pairs measured at 0.65–0.72),
+# so a 0.75 floor mass-rejected good 文言. It now catches only GROSS meaning failures; the reliable
+# meaning judgment is RECOVERABILITY (blind reconstruction + majority-voted entailment judge).
+ADEQUACY_FLOOR = 0.55
 
 
 def correctness(source: str, translation: str,

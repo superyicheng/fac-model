@@ -1,0 +1,16 @@
+{"id": "zh-narr-1", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "narrative", "source": "老人坐在门前的石阶上，望着远处的山，一句话也不说。"}
+{"id": "zh-narr-2", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "narrative", "source": "去年冬天，这个小村子第一次通了电，孩子们围着灯泡看了一整夜。"}
+{"id": "zh-abst-1", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "abstract", "source": "自由的意义不在于随心所欲，而在于懂得为何而克制。"}
+{"id": "zh-abst-2", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "abstract", "source": "如果每个人都只顾眼前的利益，社会终将失去彼此的信任。"}
+{"id": "zh-ai-1", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "ai-tech", "source": "这个算法能在海量数据中找出人眼无法察觉的规律。", "glossary": {"算法": "算法"}}
+{"id": "zh-tech-1", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "science", "source": "水由氢和氧组成，在足够低的温度下会结成冰。"}
+{"id": "zh-life-1", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "modern-life", "source": "他掏出手机，拍下这座城市入夜后亮起的第一盏灯。", "glossary": {"手机": "手机"}}
+{"id": "zh-math-1", "direction": "to_wenyan", "src_lang": "modern Chinese", "category": "math", "source": "设 x^2 + 1 = 0，则该方程在实数范围内无解。"}
+{"id": "en-aph-1", "direction": "to_wenyan", "src_lang": "English", "category": "aphorism", "source": "The mind is not a vessel to be filled, but a fire to be kindled."}
+{"id": "en-aph-2", "direction": "to_wenyan", "src_lang": "English", "category": "aphorism", "source": "When the wind rises, the wise sailor adjusts the sail rather than curses the sea."}
+{"id": "en-tech-1", "direction": "to_wenyan", "src_lang": "English", "category": "science", "source": "The oxide layer protects the metal from rust.", "glossary": {"oxide": "oxide"}}
+{"id": "en-aph-3", "direction": "to_wenyan", "src_lang": "English", "category": "aphorism", "source": "Knowledge without action is like a cloud that brings no rain."}
+{"id": "wy-back-1", "direction": "from_wenyan", "src_lang": "文言文", "category": "classic", "source": "学而时习之，不亦说乎？有朋自远方来，不亦乐乎？"}
+{"id": "wy-back-2", "direction": "from_wenyan", "src_lang": "文言文", "category": "classic", "source": "夫君子之行，静以修身，俭以养德，非淡泊无以明志，非宁静无以致远。"}
+{"id": "wy-back-3", "direction": "from_wenyan", "src_lang": "文言文", "category": "classic", "source": "水善利万物而不争，处众人之所恶，故几于道。"}
+{"id": "wy-back-4", "direction": "from_wenyan", "src_lang": "文言文", "category": "classic", "source": "臣本布衣，躬耕于南阳，苟全性命于乱世，不求闻达于诸侯。"}

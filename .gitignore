@@ -1,0 +1,74 @@
+# --- secrets ---
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+credentials*.json
+*.secret
+
+# --- model weights, adapters, checkpoints ---
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+out_stage*/
+checkpoint-*/
+checkpoints/
+
+# --- datasets and generated corpora (large) ---
+*.parquet
+*.npy
+*.npz
+/20bn-something-something-v2-*
+/Model/finetune/Classical-Modern/
+/Model/finetune/data_full/
+/Model/finetune/data_stage2/
+/Model/finetune/data_stage2_v2/
+/Model/finetune/data_stage2_v3/
+/Model/finetune/data_longform/
+/Model/finetune/data_canon_sft/
+/Model/finetune/niutrans.jsonl
+/Model/finetune/en_rules.jsonl
+/Model/finetune/constraint_pairs_big.jsonl
+/Model/finetune/quality_polish_train.jsonl
+
+# --- media, frames, tokenized outputs, downloaded dataset parts ---
+/Model/modelb/data/
+/Model/modelb/layer0/media/
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.glb
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# --- caches, builds, OS junk ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+wandb/
+logs/
+*.log
+.DS_Store
+.cache/
+.ipynb_checkpoints/
+
+# --- third-party-derived data, kept local until licence/attribution is settled (2026-12-12) ---
+# NiuTrans Classical-Modern excerpts (modern translations), MIT, needs the copyright notice
+/Model/wenyan_quality/eval/canon_backtranslation.jsonl
+# Open Images class list (Google, CC BY 4.0), needs attribution
+/Model/modelb/layer0/openimages_classes.csv
